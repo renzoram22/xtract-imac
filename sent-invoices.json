@@ -1,0 +1,170 @@
+[
+  {
+    "xtractId": 11719747,
+    "imacId": "195083",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.795Z",
+    "lastVerified": "2026-01-07T00:06:27.100Z",
+    "currentStatus": "Ingresado",
+    "xtractUpdated": true,
+    "xtractUpdateTimestamp": "2026-01-07T00:06:27.848Z"
+  },
+  {
+    "xtractId": 11719745,
+    "imacId": "195084",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.796Z",
+    "lastVerified": "2026-01-07T00:06:29.080Z",
+    "currentStatus": "Ingresado",
+    "xtractUpdated": true,
+    "xtractUpdateTimestamp": "2026-01-07T00:06:29.318Z"
+  },
+  {
+    "xtractId": 11719741,
+    "imacId": "195085",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.797Z",
+    "lastVerified": "2026-01-07T00:06:30.502Z",
+    "currentStatus": "Procesado con error"
+  },
+  {
+    "xtractId": 11719740,
+    "imacId": "195086",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.798Z",
+    "lastVerified": "2026-01-07T00:06:31.687Z",
+    "currentStatus": "Procesado con error"
+  },
+  {
+    "xtractId": 11719739,
+    "imacId": "195087",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.798Z",
+    "lastVerified": "2026-01-07T00:06:32.878Z",
+    "currentStatus": "Procesado con error"
+  },
+  {
+    "xtractId": 11719736,
+    "imacId": "195088",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.799Z",
+    "lastVerified": "2026-01-07T00:06:34.089Z",
+    "currentStatus": "Procesado con error"
+  },
+  {
+    "xtractId": 11719733,
+    "imacId": "195089",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.800Z",
+    "lastVerified": "2026-01-07T00:06:35.379Z",
+    "currentStatus": "Procesado con error"
+  },
+  {
+    "xtractId": 11719732,
+    "imacId": "195090",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.801Z",
+    "lastVerified": "2026-01-07T00:06:36.571Z",
+    "currentStatus": "Procesado con error"
+  },
+  {
+    "xtractId": 11719731,
+    "imacId": "195091",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.802Z",
+    "lastVerified": "2026-01-07T00:06:37.751Z",
+    "currentStatus": "Procesado con error"
+  },
+  {
+    "xtractId": 11719730,
+    "imacId": "195092",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.803Z",
+    "lastVerified": "2026-01-07T00:06:38.988Z",
+    "currentStatus": "Procesado con error"
+  },
+  {
+    "xtractId": 11719727,
+    "imacId": "195093",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.804Z",
+    "lastVerified": "2026-01-07T00:06:40.173Z",
+    "currentStatus": "Procesado con error"
+  },
+  {
+    "xtractId": 11719725,
+    "imacId": "195094",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.805Z",
+    "lastVerified": "2026-01-07T00:06:41.391Z",
+    "currentStatus": "Procesado con error"
+  },
+  {
+    "xtractId": 11719723,
+    "imacId": "195095",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.805Z",
+    "lastVerified": "2026-01-07T00:06:42.611Z",
+    "currentStatus": "Procesado con error"
+  },
+  {
+    "xtractId": 11719722,
+    "imacId": "195096",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.806Z",
+    "lastVerified": "2026-01-07T00:06:43.850Z",
+    "currentStatus": "Procesado con error"
+  },
+  {
+    "xtractId": 11718532,
+    "imacId": "195097",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.807Z",
+    "lastVerified": "2026-01-07T00:06:45.040Z",
+    "currentStatus": "Procesado con error"
+  },
+  {
+    "xtractId": 11718285,
+    "imacId": "195098",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.808Z",
+    "lastVerified": "2026-01-07T00:06:46.231Z",
+    "currentStatus": "Procesado con error"
+  },
+  {
+    "xtractId": 11718281,
+    "imacId": "195099",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.809Z",
+    "lastVerified": "2026-01-07T00:06:47.424Z",
+    "currentStatus": "Ingresado",
+    "xtractUpdated": true,
+    "xtractUpdateTimestamp": "2026-01-07T00:06:48.061Z"
+  },
+  {
+    "xtractId": 11717598,
+    "imacId": "195100",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.810Z",
+    "lastVerified": "2026-01-07T00:06:49.300Z",
+    "currentStatus": "Ingresado",
+    "xtractUpdated": true,
+    "xtractUpdateTimestamp": "2026-01-07T00:06:49.526Z"
+  },
+  {
+    "xtractId": 11717527,
+    "imacId": "195101",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.811Z",
+    "lastVerified": "2026-01-07T00:06:50.788Z",
+    "currentStatus": "Procesado con error"
+  },
+  {
+    "xtractId": 11717467,
+    "imacId": "195102",
+    "status": "ENVIADO",
+    "timestamp": "2026-01-06T23:54:56.812Z",
+    "lastVerified": "2026-01-07T00:06:51.980Z",
+    "currentStatus": "Procesado con error"
+  }
+]

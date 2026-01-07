@@ -1,0 +1,61 @@
+[
+  {
+    "Proveedor": "Exolgan",
+    "CUIT": "30-59057897-1",
+    "Notas": ""
+  },
+  {
+    "Proveedor": "Terminales Río de La Plata",
+    "CUIT": "30-67819180-5",
+    "Notas": ""
+  },
+  {
+    "Proveedor": "Aerolíneas Argentinas",
+    "CUIT": "30-64140555-4",
+    "Notas": ""
+  },
+  {
+    "Proveedor": "UPS",
+    "CUIT": "30-70094095-7",
+    "Notas": ""
+  },
+  {
+    "Proveedor": "Terminal 4",
+    "CUIT": "30-67819616-5",
+    "Notas": ""
+  },
+  {
+    "Proveedor": "Terminal 7",
+    "CUIT": "30-70703678-4",
+    "Notas": ""
+  },
+  {
+    "Proveedor": "DHL",
+    "CUIT": "",
+    "Notas": "Diferenciar eventual del global insertando una Referencia en el comprobante"
+  },
+  {
+    "Proveedor": "Hiperbaires S.R.L.",
+    "CUIT": "30-66340939-1",
+    "Notas": ""
+  },
+  {
+    "Proveedor": "Defibe S.A.",
+    "CUIT": "30-71080374-5",
+    "Notas": ""
+  },
+  {
+    "Proveedor": "Aeropuertos Argentina 2000",
+    "CUIT": "30-69617058-0",
+    "Notas": ""
+  },
+  {
+    "Proveedor": "SENASA",
+    "CUIT": "30-68838454-7",
+    "Notas": ""
+  }
+]
+
+
+
+

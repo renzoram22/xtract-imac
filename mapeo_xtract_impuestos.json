@@ -1,0 +1,130 @@
+{
+  "iva_025": {
+    "IMPE_IMPUESTO": "IVP",
+    "CIMP_CATEGORIA_IMP": "2.5"
+  },
+  "iva_105": {
+    "IMPE_IMPUESTO": "IVP",
+    "CIMP_CATEGORIA_IMP": "P10"
+  },
+  "iva_21": {
+    "IMPE_IMPUESTO": "IVP",
+    "CIMP_CATEGORIA_IMP": "P21"
+  },
+  "iva_27": {
+    "IMPE_IMPUESTO": "IVP",
+    "CIMP_CATEGORIA_IMP": "P27"
+  },
+  "iva_05": {
+    "IMPE_IMPUESTO": "IVP",
+    "CIMP_CATEGORIA_IMP": "P5"
+  },
+  "percepciones_iibb_caba": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "2.7"
+  },
+  "percepciones_iibb": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "BAI"
+  },
+  "percepciones_iibb_bs_as": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "BAI"
+  },
+  "percepciones_iibb_cordoba": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "IC3"
+  },
+  "percepciones_iibb_mendoza": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "MZA"
+  },
+  "percepcion_iibb_arba": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "BAP"
+  },
+  "percepciones_iibb_entre_rios": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "ENT"
+  },
+  "percepciones_iibb_corrientes": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "CTE"
+  },
+  "percepciones_iibb_tucuman": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "T16"
+  },
+  "percepciones_iibb_neuquen": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "NEU"
+  },
+  "percepciones_iibb_catamarca": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "CAT"
+  },
+  "iva_3": {
+    "IMPE_IMPUESTO": "IVP",
+    "CIMP_CATEGORIA_IMP": "P3"
+  },
+  "percepciones_iibb_jujuy": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "JUJ"
+  },
+  "percepciones_iibb_la_pampa": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "PAM"
+  },
+  "percepciones_iibb_chubut": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "PCH"
+  },
+  "percepciones_iibb_chaco": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "PCZ"
+  },
+  "percepciones_iibb_misiones": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "PMI"
+  },
+  "Percep IB RIO NEGRO": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "PRN"
+  },
+  "percepciones_iibb_salta": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "PSA"
+  },
+  "percepciones_iibb_santa_fe": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "PSF"
+  },
+  "percepciones_iibb_san_luis": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "PSL"
+  },
+  "percepcion_impuesto_a_las_ganancias": {
+    "IMPE_IMPUESTO": "PGS",
+    "CIMP_CATEGORIA_IMP": "PA1"
+  },
+  "Percp IVA 3%": {
+    "IMPE_IMPUESTO": "PIP",
+    "CIMP_CATEGORIA_IMP": "IP3"
+  },
+  "percepciones_iibb_formosa": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "PFO"
+  },
+  "percepcion_iva_rg_2048": {
+    "IMPE_IMPUESTO": "IVP",
+    "CIMP_CATEGORIA_IMP": "2.5"
+  },
+  "percepcion_pip_ip1": {
+    "IMPE_IMPUESTO": "PIP",
+    "CIMP_CATEGORIA_IMP": "IP1"
+  },
+  "percepciones_rio_negro": {
+    "IMPE_IMPUESTO": "PBP",
+    "CIMP_CATEGORIA_IMP": "PRN"
+  }
+}

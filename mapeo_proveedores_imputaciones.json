@@ -1,0 +1,4468 @@
+{
+  "20389964035": {
+    "maestro": "CCO",
+    "instancia": "4",
+    "nombreProveedor": "PEÑALOZA RAMIRO",
+    "cuentaContable": "53558",
+    "cuitOriginal": "20-38996403-5"
+  },
+  "27947228302": {
+    "maestro": "CCO",
+    "instancia": "11",
+    "nombreProveedor": "VEGA JARAMILLO NATALIA",
+    "cuentaContable": "53558",
+    "cuitOriginal": "27-94722830-2"
+  },
+  "30707014985": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "LA PROTEGIDA",
+    "cuentaContable": "53301",
+    "cuitOriginal": "30-70701498-5"
+  },
+  "27210808057": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "COLOMBO MOLINA, KARINA BEATRIZ",
+    "cuentaContable": "53301",
+    "cuitOriginal": "27-21080805-7"
+  },
+  "30515949182": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "VIAJES FAT S.A.",
+    "cuentaContable": "53301",
+    "cuitOriginal": "30-51594918-2"
+  },
+  "30701307115": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "DESPEGAR.COM",
+    "cuentaContable": "53301",
+    "cuitOriginal": "30-70130711-5"
+  },
+  "20202018271": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "LIVING TIME",
+    "cuentaContable": "53301",
+    "cuitOriginal": "20-20201827-1"
+  },
+  "30596479665": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "TUREDUAR SOCIEDAD ANONIMA",
+    "cuentaContable": "53301",
+    "cuitOriginal": "30-59647966-5"
+  },
+  "33708398999": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "SUDAMERIA",
+    "cuentaContable": "53301",
+    "cuitOriginal": "33-70839899-9"
+  },
+  "27312319786": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "CARNERO STURM MARIA AGUSTINA",
+    "cuentaContable": "52117",
+    "cuitOriginal": "27-31231978-6"
+  },
+  "27415866858": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "LOZANO SOL",
+    "cuentaContable": "53376",
+    "cuitOriginal": "27-41586685-8"
+  },
+  "30717282260": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "JUCABA",
+    "cuentaContable": "53376",
+    "cuitOriginal": "30-71728226-0"
+  },
+  "30714092487": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "SPORTS MANAGEMENT SA",
+    "cuentaContable": "53376",
+    "cuitOriginal": "30-71409248-7"
+  },
+  "27283503491": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CURA, GLADYS JESSICA",
+    "cuentaContable": "53376",
+    "cuitOriginal": "27-28350349-1"
+  },
+  "33717156019": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "VITALGY FOODS SA",
+    "cuentaContable": "53376",
+    "cuitOriginal": "33-71715601-9"
+  },
+  "27341281453": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CARLA SOFIA MACERONI",
+    "cuentaContable": "53376",
+    "cuitOriginal": "27-34128145-3"
+  },
+  "30708913363": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CLUB AMIGOS DEL DEPORTE",
+    "cuentaContable": "53376",
+    "cuitOriginal": "30-70891336-3"
+  },
+  "30709772380": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "COMMBI",
+    "cuentaContable": "53376",
+    "cuitOriginal": "30-70977238-0"
+  },
+  "30714277576": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "BROPINTER SRL",
+    "cuentaContable": "53376",
+    "cuitOriginal": "30-71427757-6"
+  },
+  "30716406233": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "COMERCIAL YODA S.A.",
+    "cuentaContable": "53376",
+    "cuitOriginal": "30-71640623-3"
+  },
+  "30715047957": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "BALTIMORE",
+    "cuentaContable": "53376",
+    "cuitOriginal": "30-71504795-7"
+  },
+  "30716667355": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "DISENOS &amp; DESARROLLOS PAVE",
+    "cuentaContable": "53380",
+    "cuitOriginal": "30-71666735-5"
+  },
+  "30708810076": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "BOREAS DESIGNS SRL",
+    "cuentaContable": "53380",
+    "cuitOriginal": "30-70881007-6"
+  },
+  "30707791833": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "FITNET S.A.",
+    "cuentaContable": "53380",
+    "cuitOriginal": "30-70779183-3"
+  },
+  "30715353918": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CHIMPANCE S.R.L.",
+    "cuentaContable": "53380",
+    "cuitOriginal": "30-71535391-8"
+  },
+  "20316041168": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "PAREDES, GABRIEL  MARIO",
+    "cuentaContable": "53380",
+    "cuitOriginal": "20-31604116-8"
+  },
+  "27284542644": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "PEREZ CAROLINA INES",
+    "cuentaContable": "53380",
+    "cuitOriginal": "27-28454264-4"
+  },
+  "20229903730": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "Matias Prieto Cane",
+    "cuentaContable": "53375",
+    "cuitOriginal": "20-22990373-0"
+  },
+  "30709422290": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "FEEDBACK",
+    "cuentaContable": "53375",
+    "cuitOriginal": "30-70942229-0"
+  },
+  "20955195311": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MONARDEZ DIAZ BASTIAN",
+    "cuentaContable": "53375",
+    "cuitOriginal": "20-95519531-1"
+  },
+  "20355696082": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "FACUNDO JESUS PEREZ COSTA",
+    "cuentaContable": "53375",
+    "cuitOriginal": "20-35569608-2"
+  },
+  "20941644849": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GARCIA, MARIO RAFAEL",
+    "cuentaContable": "53375",
+    "cuitOriginal": "20-94164484-9"
+  },
+  "30634263310": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "PRATT PINET Y ASOCIADOS S R L",
+    "cuentaContable": "53375",
+    "cuitOriginal": "30-63426331-0"
+  },
+  "20228088448": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ABREVAYA MARCELO ALBERTO",
+    "cuentaContable": "53375",
+    "cuitOriginal": "20-22808844-8"
+  },
+  "30677830839": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "PC PUBLICIDAD SA",
+    "cuentaContable": "53375",
+    "cuitOriginal": "30-67783083-9"
+  },
+  "30717764346": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GRAFICA PAPILO",
+    "cuentaContable": "53375",
+    "cuitOriginal": "30-71776434-6"
+  },
+  "30716529793": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "PREMIAR COMPAÑIA ARGENTINA",
+    "cuentaContable": "53303",
+    "cuitOriginal": "30-71652979-3"
+  },
+  "30500051163": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MERIDIONAL SEGUROS",
+    "cuentaContable": "53303",
+    "cuitOriginal": "30-50005116-3"
+  },
+  "30704961983": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "INTEGRITY SEGUROS",
+    "cuentaContable": "53303",
+    "cuitOriginal": "30-70496198-3"
+  },
+  "30500035788": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "BERKLEY INTERNATIONAL SEGUROS",
+    "cuentaContable": "53303",
+    "cuitOriginal": "30-50003578-8"
+  },
+  "30500057102": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "PARANA SOCIEDAD ANONIMA DE SEG",
+    "cuentaContable": "53303",
+    "cuitOriginal": "30-50005710-2"
+  },
+  "30500049770": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "BA SEGUROS-ZURICH",
+    "cuentaContable": "53303",
+    "cuitOriginal": "30-50004977-0"
+  },
+  "30500064478": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ASEGURAD. DE CREDITOS Y GTIAS",
+    "cuentaContable": "53303",
+    "cuitOriginal": "30-50006447-8"
+  },
+  "30717618064": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GLOBALCAUCION",
+    "cuentaContable": "53303",
+    "cuitOriginal": "30-71761806-4"
+  },
+  "30714838810": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GESTION COMPAÑIA DE SEGUROS",
+    "cuentaContable": "53303",
+    "cuitOriginal": "30-71483881-0"
+  },
+  "30711442754": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "TUTELAR SEGUROS S.A.",
+    "cuentaContable": "53303",
+    "cuitOriginal": "30-71144275-4"
+  },
+  "30710345364": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "Compañía de Seguros Insur S.A.",
+    "cuentaContable": "53303",
+    "cuitOriginal": "30-71034536-4"
+  },
+  "30500031960": {
+    "maestro": "CCO",
+    "instancia": "MESES",
+    "nombreProveedor": "B.A Seguros SMG - SWISS",
+    "cuentaContable": "1140105",
+    "cuitOriginal": "30-50003196-0"
+  },
+  "30500000127": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "SURA",
+    "cuentaContable": "52407",
+    "cuitOriginal": "30-50000012-7"
+  },
+  "30707839755": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "INTERTEK ARGENTINA CERTIFICACI",
+    "cuentaContable": "53533",
+    "cuitOriginal": "30-70783975-5"
+  },
+  "20399118892": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "PEREYRA MOINE, SEGUNDO",
+    "cuentaContable": "53527",
+    "cuitOriginal": "20-39911889-2"
+  },
+  "30709788554": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "IMAGEN 59",
+    "cuentaContable": "53527",
+    "cuitOriginal": "30-70978855-4"
+  },
+  "30712019359": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "TIENDA NUBE",
+    "cuentaContable": "53532",
+    "cuitOriginal": "30-71201935-9"
+  },
+  "30710074603": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ENEZETA SRL  (taller)",
+    "cuentaContable": "53529",
+    "cuitOriginal": "30-71007460-3"
+  },
+  "30714012505": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "EVENTOS CON EXITO S.A.",
+    "cuentaContable": "53529",
+    "cuitOriginal": "30-71401250-5"
+  },
+  "27204422678": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "DE LIO NANCY ELIDA",
+    "cuentaContable": "53529",
+    "cuitOriginal": "27-20442267-8"
+  },
+  "20292686103": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "POKE&PRINT",
+    "cuentaContable": "53529",
+    "cuitOriginal": "20-29268610-3"
+  },
+  "30596538599": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "RAGO TOURS SRL",
+    "cuentaContable": "53529",
+    "cuitOriginal": "30-59653859-9"
+  },
+  "20175435280": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CHILCZUK ANDRES SERGIO",
+    "cuentaContable": "53529",
+    "cuitOriginal": "20-17543528-0"
+  },
+  "27346146910": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ROMERO MARIA FLORENCIA",
+    "cuentaContable": "53529",
+    "cuitOriginal": "27-34614691-0"
+  },
+  "27227844960": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "PARAMIO NATACHA",
+    "cuentaContable": "53529",
+    "cuitOriginal": "27-22784496-0"
+  },
+  "30715785788": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "FOREVENTS S.R.L",
+    "cuentaContable": "53529",
+    "cuitOriginal": "30-71578578-8"
+  },
+  "30715808613": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "EMPORIO SMA S.A.S",
+    "cuentaContable": "53529",
+    "cuitOriginal": "30-71580861-3"
+  },
+  "27357244361": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "PINTADO, MARIA LAURA",
+    "cuentaContable": "53529",
+    "cuitOriginal": "27-35724436-1"
+  },
+  "20345125389": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GONZALEZ FEDERICO AGUSTIN",
+    "cuentaContable": "53529",
+    "cuitOriginal": "20-34512538-9"
+  },
+  "30717864642": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "FOTORUN SRL",
+    "cuentaContable": "53529",
+    "cuitOriginal": "30-71786464-2"
+  },
+  "27438177200": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "VIVANCO LUCIANA NOELIA",
+    "cuentaContable": "53529",
+    "cuitOriginal": "27-43817720-0"
+  },
+  "30710279779": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GENERACION DE IDEAS S.A",
+    "cuentaContable": "53529",
+    "cuitOriginal": "30-71027977-9"
+  },
+  "20951091945": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "EL MUNDO DE LOS BUDAS",
+    "cuentaContable": "53529",
+    "cuitOriginal": "20-95109194-5"
+  },
+  "20379516204": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "SCHIAVONI NICOLAS",
+    "cuentaContable": "53529",
+    "cuitOriginal": "20-37951620-4"
+  },
+  "27365279131": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ALEXANDER, JUANA",
+    "cuentaContable": "53529",
+    "cuitOriginal": "27-36527913-1"
+  },
+  "20276592751": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "BENESDRA DAVID",
+    "cuentaContable": "53529",
+    "cuitOriginal": "20-27659275-1"
+  },
+  "20942545453": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "LOZADA ALFARO, AGUSTIN ARNALDO",
+    "cuentaContable": "53529",
+    "cuitOriginal": "20-94254545-3"
+  },
+  "20301050810": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "TREPPO MAXIMILIANO",
+    "cuentaContable": "53529",
+    "cuitOriginal": "20-30105081-0"
+  },
+  "30714890316": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CASASUR PALERMO HOTEL",
+    "cuentaContable": "53529",
+    "cuitOriginal": "30-71489031-6"
+  },
+  "23237035283": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GOMEZ LEONARDO MARTIN",
+    "cuentaContable": "53529",
+    "cuitOriginal": "23-23703528-3"
+  },
+  "27345553776": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "FAZZINI SOLEDAD ESTEFANIA",
+    "cuentaContable": "53529",
+    "cuitOriginal": "27-34555377-6"
+  },
+  "27426958398": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MACERONI, VITTORIO GIUSEPPE",
+    "cuentaContable": "53529",
+    "cuitOriginal": "27-42695839-8"
+  },
+  "20253850656": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "BONAVENTURA, CARLOS DAMIAN",
+    "cuentaContable": "53529",
+    "cuitOriginal": "20-25385065-6"
+  },
+  "30717641902": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "RIDE TO GO",
+    "cuentaContable": "53529",
+    "cuitOriginal": "30-71764190-2"
+  },
+  "30714936723": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ARIES RENT A CAR SA",
+    "cuentaContable": "53529",
+    "cuitOriginal": "30-71493672-3"
+  },
+  "20365400033": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ALMIRON RISCALA RAMIRO PATRICI",
+    "cuentaContable": "53529",
+    "cuitOriginal": "20-36540003-3"
+  },
+  "30581106234": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "TRANSPORTES IMAZ SRL",
+    "cuentaContable": "53529",
+    "cuitOriginal": "30-58110623-4"
+  },
+  "30717437051": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CAFE RVR S.R.L.",
+    "cuentaContable": "53529",
+    "cuitOriginal": "30-71743705-1"
+  },
+  "27923287774": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "BANDERAS DEL SOL",
+    "cuentaContable": "53529",
+    "cuitOriginal": "27-92328777-4"
+  },
+  "30717871088": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "EXPERIENCIAS TEMPORALES SA",
+    "cuentaContable": "53529",
+    "cuitOriginal": "30-71787108-8"
+  },
+  "30694357772": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "TEXTIL GLUCK SRL",
+    "cuentaContable": "53529",
+    "cuitOriginal": "30-69435777-2"
+  },
+  "20258208340": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "RANDAZZO PABLO ARIEL",
+    "cuentaContable": "53529",
+    "cuitOriginal": "20-25820834-0"
+  },
+  "20407339437": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CANEVA LUCIO",
+    "cuentaContable": "53531",
+    "cuitOriginal": "20-40733943-7"
+  },
+  "27317631680": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CASANOVA AGUSTINA MARIA",
+    "cuentaContable": "53531",
+    "cuitOriginal": "27-31763168-0"
+  },
+  "30715964313": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "RED HOOK DATA S.A",
+    "cuentaContable": "53531",
+    "cuitOriginal": "30-71596431-3"
+  },
+  "30709555673": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "publicartel sa",
+    "cuentaContable": "53531",
+    "cuitOriginal": "30-70955567-3"
+  },
+  "30707888624": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ST PRODUCCIONES SA",
+    "cuentaContable": "53531",
+    "cuitOriginal": "30-70788862-4"
+  },
+  "20252572210": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "STAMATI NICOLAS",
+    "cuentaContable": "53531",
+    "cuitOriginal": "20-25257221-0"
+  },
+  "30715150642": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GALERIA UNION S.R.L",
+    "cuentaContable": "53531",
+    "cuitOriginal": "30-71515064-2"
+  },
+  "20955259069": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "REYES PIPPO, ANDRES GASTON",
+    "cuentaContable": "53531",
+    "cuitOriginal": "20-95525906-9"
+  },
+  "27234698376": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ZANITTI GRACIELA INES",
+    "cuentaContable": "53531",
+    "cuitOriginal": "27-23469837-6"
+  },
+  "20412173857": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "PALLOTTO NICOLAS EZEQUIEL",
+    "cuentaContable": "53531",
+    "cuitOriginal": "20-41217385-7"
+  },
+  "20319510940": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GHIGLIONE MARIANO GERMAN",
+    "cuentaContable": "53531",
+    "cuitOriginal": "20-31951094-0"
+  },
+  "33718507249": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "SNEAKERHOUSE",
+    "cuentaContable": "53531",
+    "cuitOriginal": "33-71850724-9"
+  },
+  "20396690315": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ROLANDELLI LUCAS",
+    "cuentaContable": "53531",
+    "cuitOriginal": "20-39669031-5"
+  },
+  "30688476360": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "KUARZO ARGENTINA S.A",
+    "cuentaContable": "53531",
+    "cuitOriginal": "30-68847636-0"
+  },
+  "33677405789": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ESTUDIO MAYOR S.A",
+    "cuentaContable": "53531",
+    "cuitOriginal": "33-67740578-9"
+  },
+  "30717980995": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "AGENCIA ELEVEN",
+    "cuentaContable": "53531",
+    "cuitOriginal": "30-71798099-5"
+  },
+  "20428761244": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "LLORENTE NICOLAS LAUTARO",
+    "cuentaContable": "53531",
+    "cuitOriginal": "20-42876124-4"
+  },
+  "27449608173": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ALDACOURROU LUCIANA",
+    "cuentaContable": "53531",
+    "cuitOriginal": "27-44960817-3"
+  },
+  "27424701128": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "SCHNEIDER, CATHERINE",
+    "cuentaContable": "53531",
+    "cuitOriginal": "27-42470112-8"
+  },
+  "30715500899": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ALMA CORP GROUP SRL",
+    "cuentaContable": "53531",
+    "cuitOriginal": "30-71550089-9"
+  },
+  "30712274073": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MINIMA FOTOS SRL",
+    "cuentaContable": "53348",
+    "cuitOriginal": "30-71227407-3"
+  },
+  "30678191805": {
+    "maestro": "CCO",
+    "instancia": "4",
+    "nombreProveedor": "TERMINALES RIO DE LA PLATA S.A",
+    "cuentaContable": "53302",
+    "cuitOriginal": "30-67819180-5"
+  },
+  "30714148261": {
+    "maestro": "CCO",
+    "instancia": "4",
+    "nombreProveedor": "ASAM ARGENTINA S.A",
+    "cuentaContable": "53302",
+    "cuitOriginal": "30-71414826-1"
+  },
+  "20242294786": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "CAPITAL HUMANO",
+    "cuentaContable": "52316",
+    "cuitOriginal": "20-24229478-6"
+  },
+  "23300372589": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "ROITVAN CONTINO JOEL",
+    "cuentaContable": "52316",
+    "cuitOriginal": "23-30037258-9"
+  },
+  "30707842330": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "CENTRO MEDICO  FITZ ROY",
+    "cuentaContable": "52316",
+    "cuitOriginal": "30-70784233-0"
+  },
+  "33710567099": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "MICHAEL PAGE INTERNATIONAL ARG",
+    "cuentaContable": "52316",
+    "cuitOriginal": "33-71056709-9"
+  },
+  "20075994304": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "SM SISTEMA MEDICO",
+    "cuentaContable": "52316",
+    "cuitOriginal": "20-07599430-4"
+  },
+  "30546741253": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "OSDE",
+    "cuentaContable": "52310",
+    "cuitOriginal": "30-54674125-3"
+  },
+  "30654855168": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "SWISS MEDICAL *nuevo cbu*",
+    "cuentaContable": "52310",
+    "cuitOriginal": "30-65485516-8"
+  },
+  "30557758654": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ADGYA",
+    "cuentaContable": "53525",
+    "cuitOriginal": "30-55775865-4"
+  },
+  "20137824710": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "LANGTRY DAVID",
+    "cuentaContable": "53525",
+    "cuitOriginal": "20-13782471-0"
+  },
+  "27288119967": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "LAMANNA IVANA PAOLA",
+    "cuentaContable": "53523",
+    "cuitOriginal": "27-28811996-7"
+  },
+  "20236852025": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GOMEZ WALTER",
+    "cuentaContable": "53522",
+    "cuitOriginal": "20-23685202-5"
+  },
+  "20258557205": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GRAFICA ARGENTINA",
+    "cuentaContable": "53522",
+    "cuitOriginal": "20-25855720-5"
+  },
+  "20141886259": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CAMPERI GABRIEL ESTEBAN",
+    "cuentaContable": "53522",
+    "cuitOriginal": "20-14188625-9"
+  },
+  "30710000782": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "FG MEDIOS S.A",
+    "cuentaContable": "53521",
+    "cuitOriginal": "30-71000078-2"
+  },
+  "20076059315": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MAR.COM",
+    "cuentaContable": "53521",
+    "cuitOriginal": "20-07605931-5"
+  },
+  "30717500284": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GRAFICA IKIGAI SRL",
+    "cuentaContable": "53521",
+    "cuitOriginal": "30-71750028-4"
+  },
+  "20345060171": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "STEINGAR JONATHAN",
+    "cuentaContable": "53526",
+    "cuitOriginal": "20-34506017-1"
+  },
+  "30999284899": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "TIGRE MUNICIPIO",
+    "cuentaContable": "52518",
+    "cuitOriginal": "30-99928489-9"
+  },
+  "24254888369": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "CASTILLO RODOLFO ARIEL",
+    "cuentaContable": "1260101",
+    "cuitOriginal": "24-25488836-9"
+  },
+  "30708880775": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "GRUPO INDIGO S.A",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-70888077-5"
+  },
+  "30711149364": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "TEXTIL PURPURA S.A",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71114936-4"
+  },
+  "30715367064": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "AWAMTEX",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71536706-4"
+  },
+  "30717133125": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "TELA 770 SRL",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71713312-5"
+  },
+  "23288630844": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "GUINDI REGINA MAGALI",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "23-28863084-4"
+  },
+  "30714207802": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "LAOBAN S.A",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71420780-2"
+  },
+  "30716669064": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "Tinta Fina S.A.",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71666906-4"
+  },
+  "30716396629": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "COOL POP S.R.L.",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71639662-9"
+  },
+  "20957575227": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "KHLYNIN EVGUENI",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "20-95757522-7"
+  },
+  "30610597579": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "RIMON SOCIEDAD ANONIMA",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-61059757-9"
+  },
+  "30707365648": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "LA SELENA S.A.",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-70736564-8"
+  },
+  "30710769369": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "RINCON TEXTIL",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71076936-9"
+  },
+  "30717217671": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "BODEGA TEXTIL SRL",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71721767-1"
+  },
+  "20239959955": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "LEVY ARIEL MARTIN",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "20-23995995-5"
+  },
+  "30710784074": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "BLUTEX S.A.",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71078407-4"
+  },
+  "30715336622": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "BISORA GROUP S.A.",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71533662-2"
+  },
+  "30715214535": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "RSS S.R.L.",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71521453-5"
+  },
+  "30716414244": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "BAANSTRAAT SRL",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71641424-4"
+  },
+  "30715728806": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "AZAI S.R.L",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71572880-6"
+  },
+  "30717679683": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "FEINA S.A.",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71767968-3"
+  },
+  "30717448258": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "UNITEXT S.R.L.",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71744825-8"
+  },
+  "30716910691": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "SHEITEX SRL",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71691069-1"
+  },
+  "30716363062": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "SORRISO S.A.",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71636306-2"
+  },
+  "30715420941": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "KLH IMPORTADORA TEXTIL",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71542094-1"
+  },
+  "30618820455": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "VICUNHA ARGENTINA S.A",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-61882045-5"
+  },
+  "30715364448": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "TIACA TEX S.R.L.",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71536444-8"
+  },
+  "30708560509": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "BLEWALD S.A.",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-70856050-9"
+  },
+  "30717116654": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "SUN BLACK SRL",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71711665-4"
+  },
+  "30718504283": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "MALTA TEXTIL SRL",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71850428-3"
+  },
+  "30714214884": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "SAMAY TEXTIL S.A.",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71421488-4"
+  },
+  "33709483779": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "SUOLA SA",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "33-70948377-9"
+  },
+  "30715336878": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "CANARIO",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71533687-8"
+  },
+  "30657237449": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "ENOD S.A.",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-65723744-9"
+  },
+  "30503131508": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "FLANDRIA",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-50313150-8"
+  },
+  "30661245464": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "HARLYE SA",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-66124546-4"
+  },
+  "30716212390": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "DEPORCITY",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71621239-0"
+  },
+  "30709328448": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "KOLL TEX  S.A",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-70932844-8"
+  },
+  "30708169060": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "BUBYTEX SRL - EX HONO",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-70816906-0"
+  },
+  "30717312526": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "MEIDA S.R.L.",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71731252-6"
+  },
+  "30523202355": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "DULCOR",
+    "cuentaContable": "1150131",
+    "cuitOriginal": "30-52320235-5"
+  },
+  "30681801975": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "LECKER ARGENTINA S.A",
+    "cuentaContable": "1150131",
+    "cuitOriginal": "30-68180197-5"
+  },
+  "27306471886": {
+    "maestro": "CCO",
+    "instancia": "MESES",
+    "nombreProveedor": "VERDI NOELIA CRISTINA",
+    "cuentaContable": "1260130",
+    "cuitOriginal": "27-30647188-6"
+  },
+  "30712218866": {
+    "maestro": "CCO",
+    "instancia": "MESES",
+    "nombreProveedor": "The Action Design Company S.A",
+    "cuentaContable": "1260130",
+    "cuitOriginal": "30-71221886-6"
+  },
+  "30707645268": {
+    "maestro": "CCO",
+    "instancia": "MESES",
+    "nombreProveedor": "SANITARIOS PANAMERICANA S.A",
+    "cuentaContable": "1260130",
+    "cuitOriginal": "30-70764526-8"
+  },
+  "30541304386": {
+    "maestro": "CCO",
+    "instancia": "MESES",
+    "nombreProveedor": "ELECTRICIDAD HAEDO",
+    "cuentaContable": "1260130",
+    "cuitOriginal": "30-54130438-6"
+  },
+  "27350804361": {
+    "maestro": "CCO",
+    "instancia": "MESES",
+    "nombreProveedor": "CASA ROMA CRISTALES",
+    "cuentaContable": "1260130",
+    "cuitOriginal": "27-35080436-1"
+  },
+  "20225018988": {
+    "maestro": "CCO",
+    "instancia": "MESES",
+    "nombreProveedor": "PARANA 201",
+    "cuentaContable": "1260130",
+    "cuitOriginal": "20-22501898-8"
+  },
+  "20167235973": {
+    "maestro": "CCO",
+    "instancia": "MESES",
+    "nombreProveedor": "DALTON ROBERTO TOMAS",
+    "cuentaContable": "1260130",
+    "cuitOriginal": "20-16723597-3"
+  },
+  "23149020489": {
+    "maestro": "CCO",
+    "instancia": "MESES",
+    "nombreProveedor": "GONZALEZ GABRIEL GUILLERMO",
+    "cuentaContable": "1260130",
+    "cuitOriginal": "23-14902048-9"
+  },
+  "20181221535": {
+    "maestro": "CCO",
+    "instancia": "MESES",
+    "nombreProveedor": "FIAMBERTI CARLOS MARTIN",
+    "cuentaContable": "1260130",
+    "cuitOriginal": "20-18122153-5"
+  },
+  "20259333327": {
+    "maestro": "CCO",
+    "instancia": "MESES",
+    "nombreProveedor": "RODRIGUEZ MIGUEL ALEJANDRO",
+    "cuentaContable": "1260130",
+    "cuitOriginal": "20-25933332-7"
+  },
+  "30714565814": {
+    "maestro": "CCO",
+    "instancia": "MESES",
+    "nombreProveedor": "PONASEC",
+    "cuentaContable": "1260130",
+    "cuitOriginal": "30-71456581-4"
+  },
+  "30652049555": {
+    "maestro": "CCO",
+    "instancia": "MESES",
+    "nombreProveedor": "CERRAJERIA SAN ISIDRO  SRL",
+    "cuentaContable": "1260130",
+    "cuitOriginal": "30-65204955-5"
+  },
+  "30711312958": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "NETMAK SRL",
+    "cuentaContable": "52119",
+    "cuitOriginal": "30-71131295-8"
+  },
+  "30714433438": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "TECNO FINESTRAM",
+    "cuentaContable": "52119",
+    "cuitOriginal": "30-71443343-8"
+  },
+  "30716079720": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "XENCAL EXTRUCTURAS S.R.L.",
+    "cuentaContable": "52119",
+    "cuitOriginal": "30-71607972-0"
+  },
+  "20259833923": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "ANDREA DECO HOME",
+    "cuentaContable": "52119",
+    "cuitOriginal": "20-25983392-3"
+  },
+  "30712687009": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "FIDEICOMISO C.T.&S.G",
+    "cuentaContable": "52119",
+    "cuitOriginal": "30-71268700-9"
+  },
+  "00000000000": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ALICIA FERNANDEZ CHAVEZ",
+    "cuentaContable": "52308",
+    "cuitOriginal": "00-00000000-0"
+  },
+  "30710588224": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "PRONEXO SRL",
+    "cuentaContable": "1150108",
+    "cuitOriginal": "30-71058822-4"
+  },
+  "30711452571": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "CO&CO GROUP",
+    "cuentaContable": "1150108",
+    "cuitOriginal": "30-71145257-1"
+  },
+  "99999999999": {
+    "maestro": "CCO",
+    "instancia": "4",
+    "nombreProveedor": "PROVEDORES EVENTUALES",
+    "cuentaContable": "54109",
+    "cuitOriginal": "99-99999999-9"
+  },
+  "30715334336": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "LIGA BAFI S.R.L.",
+    "cuentaContable": "52616",
+    "cuitOriginal": "30-71533433-6"
+  },
+  "30554407052": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MICROPACK",
+    "cuentaContable": "52619",
+    "cuitOriginal": "30-55440705-2"
+  },
+  "20326380424": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MAGRINI MARIANO",
+    "cuentaContable": "52619",
+    "cuitOriginal": "20-32638042-4"
+  },
+  "33717508039": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "BS SPORTS BUSINESS & ENTERTAIN",
+    "cuentaContable": "53546",
+    "cuitOriginal": "33-71750803-9"
+  },
+  "27413906704": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GUERNOS MICAELA AGOSTINA",
+    "cuentaContable": "53546",
+    "cuitOriginal": "27-41390670-4"
+  },
+  "27353433348": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MAGRINI FLAVIA MARIA",
+    "cuentaContable": "52620",
+    "cuitOriginal": "27-35343334-8"
+  },
+  "20308607322": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "FERNANDEZ ULISES ANDRES",
+    "cuentaContable": "52618",
+    "cuitOriginal": "20-30860732-2"
+  },
+  "30648550487": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "TELE RED IMAGEN S A",
+    "cuentaContable": "52618",
+    "cuitOriginal": "30-64855048-7"
+  },
+  "20276896130": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "Andres Bulgheroni",
+    "cuentaContable": "52618",
+    "cuitOriginal": "20-27689613-0"
+  },
+  "27398004111": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "BARRANTES PEREYRA ROZAS",
+    "cuentaContable": "52618",
+    "cuitOriginal": "27-39800411-1"
+  },
+  "20367857731": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MIEREZ DAMIAN MARTIN",
+    "cuentaContable": "52618",
+    "cuitOriginal": "20-36785773-1"
+  },
+  "33701757659": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "PUBLICIDAD ESTATICA INTER",
+    "cuentaContable": "52618",
+    "cuitOriginal": "33-70175765-9"
+  },
+  "27352667299": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MALLO DOLORES",
+    "cuentaContable": "52618",
+    "cuitOriginal": "27-35266729-9"
+  },
+  "27191164143": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CHACON RODRIGUEZ FELIX JESUS",
+    "cuentaContable": "52618",
+    "cuitOriginal": "27-19116414-3"
+  },
+  "33714779309": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ALARCON MANIQUIES",
+    "cuentaContable": "53554",
+    "cuitOriginal": "33-71477930-9"
+  },
+  "20393575221": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "PALACIO VICTORIA MOLOTOK",
+    "cuentaContable": "53554",
+    "cuitOriginal": "20-39357522-1"
+  },
+  "30715554530": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "BULLMETRIX SRL",
+    "cuentaContable": "53555",
+    "cuitOriginal": "30-71555453-0"
+  },
+  "20330187566": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GUEREZTA PABLO MARTIN",
+    "cuentaContable": "53555",
+    "cuitOriginal": "20-33018756-6"
+  },
+  "27046127736": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MENENDEZ DORITA ANA",
+    "cuentaContable": "53555",
+    "cuitOriginal": "27-04612773-6"
+  },
+  "20351465469": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MANGIERI LEONEL IVAN",
+    "cuentaContable": "53555",
+    "cuitOriginal": "20-35146546-9"
+  },
+  "20373965384": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CHIAVASSA EUGENIO JUAN",
+    "cuentaContable": "53555",
+    "cuitOriginal": "20-37396538-4"
+  },
+  "20353354222": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CAIRO MARTIN HERNAN",
+    "cuentaContable": "53555",
+    "cuitOriginal": "20-35335422-2"
+  },
+  "27369816719": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "VALENZUELA NOELIA SOLANGE",
+    "cuentaContable": "53555",
+    "cuitOriginal": "27-36981671-9"
+  },
+  "20334416632": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "VIGABRIEL JONATAN ARTURO",
+    "cuentaContable": "53555",
+    "cuitOriginal": "20-33441663-2"
+  },
+  "20160232162": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "FERNANDEZ RUBEN",
+    "cuentaContable": "53555",
+    "cuitOriginal": "20-16023216-2"
+  },
+  "20370528781": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GONZALEZ ALMIRON LUCAS",
+    "cuentaContable": "53555",
+    "cuitOriginal": "20-37052878-1"
+  },
+  "27405130543": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MALVIDO MARTINA",
+    "cuentaContable": "53555",
+    "cuitOriginal": "27-40513054-3"
+  },
+  "23372171189": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CIRIELLO FEDERICO MAURO",
+    "cuentaContable": "53555",
+    "cuitOriginal": "23-37217118-9"
+  },
+  "20320140472": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CONCA PABLO DAMIAN",
+    "cuentaContable": "53555",
+    "cuitOriginal": "20-32014047-2"
+  },
+  "27959477421": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "RODRIGUEZ MARI TIFFANI VALKIRI",
+    "cuentaContable": "53555",
+    "cuitOriginal": "27-95947742-1"
+  },
+  "27410060278": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CALDERINI MARIA SOL",
+    "cuentaContable": "53555",
+    "cuitOriginal": "27-41006027-8"
+  },
+  "34500045339": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "SAN CRISTOBAL S.M.S.G.",
+    "cuentaContable": "53555",
+    "cuitOriginal": "34-50004533-9"
+  },
+  "30711015805": {
+    "maestro": "CCO",
+    "instancia": "4",
+    "nombreProveedor": "CRECER S.G.R",
+    "cuentaContable": "54101",
+    "cuitOriginal": "30-71101580-5"
+  },
+  "30715847929": {
+    "maestro": "CCO",
+    "instancia": "4",
+    "nombreProveedor": "BT SHOPS SAS",
+    "cuentaContable": "54101",
+    "cuitOriginal": "30-71584792-9"
+  },
+  "30709422746": {
+    "maestro": "CCO",
+    "instancia": "4",
+    "nombreProveedor": "CONFIABLES S.G.R.",
+    "cuentaContable": "54101",
+    "cuitOriginal": "30-70942274-6"
+  },
+  "30714378054": {
+    "maestro": "CCO",
+    "instancia": "MESES",
+    "nombreProveedor": "SISTEMAS DE CARGA SA",
+    "cuentaContable": "1260120",
+    "cuitOriginal": "30-71437805-4"
+  },
+  "30521151818": {
+    "maestro": "CCO",
+    "instancia": "4",
+    "nombreProveedor": "TTS VIAJES S.A.",
+    "cuentaContable": "53502",
+    "cuitOriginal": "30-52115181-8"
+  },
+  "33716840269": {
+    "maestro": "CCO",
+    "instancia": "4",
+    "nombreProveedor": "VITALI S.A",
+    "cuentaContable": "53505",
+    "cuitOriginal": "33-71684026-9"
+  },
+  "20924243725": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "PJ NET",
+    "cuentaContable": "52606",
+    "cuitOriginal": "20-92424372-5"
+  },
+  "30714774529": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "QG S.R.L",
+    "cuentaContable": "52606",
+    "cuitOriginal": "30-71477452-9"
+  },
+  "30628455518": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "NOSIS",
+    "cuentaContable": "52606",
+    "cuitOriginal": "30-62845551-8"
+  },
+  "27205974593": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "CYNTHIA WERTHEIN",
+    "cuentaContable": "52601",
+    "cuitOriginal": "27-20597459-3"
+  },
+  "30714751138": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "ABC MERCADO DE CAMBIOS S.A",
+    "cuentaContable": "52601",
+    "cuitOriginal": "30-71475113-8"
+  },
+  "27325238831": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "ADELARDI MIRANDA ANA FLORENCIA",
+    "cuentaContable": "52601",
+    "cuitOriginal": "27-32523883-1"
+  },
+  "30716526298": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "GEPACRO SA",
+    "cuentaContable": "52601",
+    "cuitOriginal": "30-71652629-8"
+  },
+  "33712195989": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "GROW CONSULTORES S.R.L.",
+    "cuentaContable": "52601",
+    "cuitOriginal": "33-71219598-9"
+  },
+  "20320913072": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "RAMIRO RUBINSKA",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-32091307-2"
+  },
+  "20215792731": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "CIMINELLI MARIANO",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-21579273-1"
+  },
+  "30649772580": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "ESTUDIO LEVY GUIDO",
+    "cuentaContable": "52601",
+    "cuitOriginal": "30-64977258-0"
+  },
+  "20184014948": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "HERMAN FERNANDO GABRIEL",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-18401494-8"
+  },
+  "27184590870": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "CYNTHIA CLAUDIA DURAND",
+    "cuentaContable": "52601",
+    "cuitOriginal": "27-18459087-0"
+  },
+  "27234734488": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "ANA CRISTINA PALESA",
+    "cuentaContable": "52601",
+    "cuitOriginal": "27-23473448-8"
+  },
+  "20055258504": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "BOLO BOLAÑO EDUARDO JORGE",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-05525850-4"
+  },
+  "20369892321": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "PAIARDI MAURICIO",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-36989232-1"
+  },
+  "20312075521": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "GONZALO GOBERNA",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-31207552-1"
+  },
+  "20317507004": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "GUIDO FERRAIUOLO",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-31750700-4"
+  },
+  "20216711808": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "COHEN PEDRO MARTIN",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-21671180-8"
+  },
+  "20359619376": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "SCHERZO LUCIANO",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-35961937-6"
+  },
+  "30712223797": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "NEXT SEASON SRL",
+    "cuentaContable": "52601",
+    "cuitOriginal": "30-71222379-7"
+  },
+  "20374315758": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "TOMAS MUSERI",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-37431575-8"
+  },
+  "27190158743": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "DIAZ KUAIK, ILIANA",
+    "cuentaContable": "52601",
+    "cuitOriginal": "27-19015874-3"
+  },
+  "30717415171": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "GRUPO CHOMER SA.",
+    "cuentaContable": "52601",
+    "cuitOriginal": "30-71741517-1"
+  },
+  "30710424558": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "CONSULTORES M&B SRL *NUEVO CBU",
+    "cuentaContable": "52601",
+    "cuitOriginal": "30-71042455-8"
+  },
+  "20226567799": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "BALCASTRO CHRISTIAN MARCELO",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-22656779-9"
+  },
+  "27235108165": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "ANALIA GABRIELA KADYSZ",
+    "cuentaContable": "52601",
+    "cuitOriginal": "27-23510816-5"
+  },
+  "30717461076": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "Leren Tech SA",
+    "cuentaContable": "52601",
+    "cuitOriginal": "30-71746107-6"
+  },
+  "30711268843": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "UNISA INVERSIONES S.A",
+    "cuentaContable": "52601",
+    "cuitOriginal": "30-71126884-3"
+  },
+  "20107907972": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "QUESUS DANIEL",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-10790797-2"
+  },
+  "27259840908": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "VINER MAYRA",
+    "cuentaContable": "52601",
+    "cuitOriginal": "27-25984090-8"
+  },
+  "20222518483": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "HERNAN BRAUN",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-22251848-3"
+  },
+  "20266200103": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "ESTUDIO KASANETZ",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-26620010-3"
+  },
+  "20200054270": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "ESTUDIO ROSENBLAT",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-20005427-0"
+  },
+  "27247524520": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "MARINA WICHTEL",
+    "cuentaContable": "52601",
+    "cuitOriginal": "27-24752452-0"
+  },
+  "27319165261": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "Natalia Mizrahi",
+    "cuentaContable": "52323",
+    "cuitOriginal": "27-31916526-1"
+  },
+  "20320643598": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "NASSIMOFF - FASHION RH",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-32064359-8"
+  },
+  "30716745984": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "CHILAVERT EVENTING S.A.",
+    "cuentaContable": "52601",
+    "cuitOriginal": "30-71674598-4"
+  },
+  "20206170078": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "SOLDAINI FERNANDO TOMAS",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-20617007-8"
+  },
+  "20303337017": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "EMILIO GABRIEL OSSO",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-30333701-7"
+  },
+  "20284459076": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "NOSDEO ARIEL",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-28445907-6"
+  },
+  "27272027906": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "BAZAN RECOBA ANA LAURA",
+    "cuentaContable": "52601",
+    "cuitOriginal": "27-27202790-6"
+  },
+  "27246625803": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "TERESA RODRIGUE",
+    "cuentaContable": "52601",
+    "cuitOriginal": "27-24662580-3"
+  },
+  "20386135720": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "CRESPILLIO RODRIGO ARIEL",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-38613572-0"
+  },
+  "33714940819": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "CICLES MATE SRL",
+    "cuentaContable": "52601",
+    "cuitOriginal": "33-71494081-9"
+  },
+  "27363975327": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "FERNANDA GLUNZ",
+    "cuentaContable": "52601",
+    "cuitOriginal": "27-36397532-7"
+  },
+  "30716756471": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "INTEGRA COMEX",
+    "cuentaContable": "52601",
+    "cuitOriginal": "30-71675647-1"
+  },
+  "20227494000": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "MARTINEZ FELIPE",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-22749400-0"
+  },
+  "30711488975": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "ERRANDS COMERCIAL",
+    "cuentaContable": "52601",
+    "cuitOriginal": "30-71148897-5"
+  },
+  "27342112558": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "KIM NATALIA",
+    "cuentaContable": "52601",
+    "cuitOriginal": "27-34211255-8"
+  },
+  "20179517907": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "PABLO ALEJANDRO BRAIER",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-17951790-7"
+  },
+  "30715543202": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "FIDEICOMISO BUSINESS",
+    "cuentaContable": "52601",
+    "cuitOriginal": "30-71554320-2"
+  },
+  "27387070104": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "BETTINELLI AGOSTINA ROSARIO",
+    "cuentaContable": "52601",
+    "cuitOriginal": "27-38707010-4"
+  },
+  "20272814776": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "LA GATTINA MARCELO",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-27281477-6"
+  },
+  "20358632816": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "VIVIANI FEDERICO ARIEL",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-35863281-6"
+  },
+  "20218899820": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "CLAUDIO GRIGÜELO",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-21889982-0"
+  },
+  "20328527481": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "DENIRON",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-32852748-1"
+  },
+  "23298720329": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "LAMAS, NESTOR DANIEL",
+    "cuentaContable": "52601",
+    "cuitOriginal": "23-29872032-9"
+  },
+  "20117700527": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "GOMEZ DANIEL ESTEBAN",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-11770052-7"
+  },
+  "20423398311": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "CHAVEZ LUIS JEREMY JASON",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-42339831-1"
+  },
+  "20200245386": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "ARIEL SYKULER",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-20024538-6"
+  },
+  "30707765042": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "AUTOMOVILES SSA SRL",
+    "cuentaContable": "52601",
+    "cuitOriginal": "30-70776504-2"
+  },
+  "27092921846": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "PEREYRA",
+    "cuentaContable": "52601",
+    "cuitOriginal": "27-09292184-6"
+  },
+  "20219246243": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "DIEGO ADRIAN AIZEN (abogado)",
+    "cuentaContable": "52601",
+    "cuitOriginal": "20-21924624-3"
+  },
+  "27288406141": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "REYNOLDS MARIANA VANINA",
+    "cuentaContable": "52601",
+    "cuitOriginal": "27-28840614-1"
+  },
+  "30688382250": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "MRT SA",
+    "cuentaContable": "52103",
+    "cuitOriginal": "30-68838225-0"
+  },
+  "30714004758": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "PLATINUM HOMES S.A.",
+    "cuentaContable": "52103",
+    "cuitOriginal": "30-71400475-8"
+  },
+  "30716179628": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "SOLFEAL S.A.S",
+    "cuentaContable": "52103",
+    "cuitOriginal": "30-71617962-8"
+  },
+  "30656017631": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "GS1",
+    "cuentaContable": "51110",
+    "cuitOriginal": "30-65601763-1"
+  },
+  "30711516057": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ENTERPRISE APPLICATIONS SA",
+    "cuentaContable": "53394",
+    "cuitOriginal": "30-71151605-7"
+  },
+  "30709807710": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "SCRIPT PLUS S.R.L.",
+    "cuentaContable": "53550",
+    "cuitOriginal": "30-70980771-0"
+  },
+  "20316523197": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GOTTLIEB JAVIER",
+    "cuentaContable": "53550",
+    "cuitOriginal": "20-31652319-7"
+  },
+  "30662003588": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "TRAVEL ONE SRL",
+    "cuentaContable": "53550",
+    "cuitOriginal": "30-66200358-8"
+  },
+  "27239582961": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "BUCAI VALERIA VICTORIA",
+    "cuentaContable": "52107",
+    "cuitOriginal": "27-23958296-1"
+  },
+  "23955020219": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "RUEDA NIETO CARLOS ARTURO",
+    "cuentaContable": "52107",
+    "cuitOriginal": "23-95502021-9"
+  },
+  "30660294836": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "SOLUTIONS GROUP S.A",
+    "cuentaContable": "52107",
+    "cuitOriginal": "30-66029483-6"
+  },
+  "33698796109": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "CHAMICAL",
+    "cuentaContable": "52107",
+    "cuitOriginal": "33-69879610-9"
+  },
+  "30718042204": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "DISPENSER JG SRL",
+    "cuentaContable": "52107",
+    "cuitOriginal": "30-71804220-4"
+  },
+  "30548083156": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "COTO C.I.C.S.A.",
+    "cuentaContable": "52107",
+    "cuitOriginal": "30-54808315-6"
+  },
+  "33527840029": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "LA TOALLERA ARGENTINA SRL",
+    "cuentaContable": "52107",
+    "cuitOriginal": "33-52784002-9"
+  },
+  "30707077332": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "SEGAFREDO ZANETTI ARG",
+    "cuentaContable": "52107",
+    "cuitOriginal": "30-70707733-2"
+  },
+  "30642796204": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "CHOCOLATE COLONIAL S.A.",
+    "cuentaContable": "52107",
+    "cuitOriginal": "30-64279620-4"
+  },
+  "30663005843": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "MAXICONSUMO SA",
+    "cuentaContable": "52107",
+    "cuitOriginal": "30-66300584-3"
+  },
+  "27309272795": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "LA ESPONJA RABIOSA de KAIRUZ",
+    "cuentaContable": "52107",
+    "cuitOriginal": "27-30927279-5"
+  },
+  "30687310434": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "CARREFOUR ARGENTINA SA",
+    "cuentaContable": "52107",
+    "cuitOriginal": "30-68731043-4"
+  },
+  "30714831735": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "PROVEND S.R.L",
+    "cuentaContable": "52107",
+    "cuitOriginal": "30-71483173-5"
+  },
+  "30715725505": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "PAPEL WEST",
+    "cuentaContable": "52107",
+    "cuitOriginal": "30-71572550-5"
+  },
+  "30571866818": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "COOP. TORTUGUITAS(pago BBVA)",
+    "cuentaContable": "52108",
+    "cuitOriginal": "30-57186681-8"
+  },
+  "30696850972": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "METROTEL",
+    "cuentaContable": "52108",
+    "cuitOriginal": "30-69685097-2"
+  },
+  "30684621781": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "B. A. ZONA FRANCA LA PLATA S.A",
+    "cuentaContable": "1150116",
+    "cuitOriginal": "30-68462178-1"
+  },
+  "30540414803": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "TRANSPORTE SPACAPAN S.A.",
+    "cuentaContable": "1150116",
+    "cuitOriginal": "30-54041480-3"
+  },
+  "20302514543": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "BALARINO IVAN CLAUDIO (CEXAR)",
+    "cuentaContable": "1150116",
+    "cuitOriginal": "20-30251454-3"
+  },
+  "30715815180": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "OCEAN NETWORK EXPRESS",
+    "cuentaContable": "1150116",
+    "cuitOriginal": "30-71581518-0"
+  },
+  "30663140996": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "ANMAT",
+    "cuentaContable": "1150116",
+    "cuitOriginal": "30-66314099-6"
+  },
+  "30515654379": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "HUERQUE PUELCHE S.A.",
+    "cuentaContable": "1150116",
+    "cuitOriginal": "30-51565437-9"
+  },
+  "30714745472": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "EXPRESO LOSA",
+    "cuentaContable": "1150116",
+    "cuitOriginal": "30-71474547-2"
+  },
+  "30714953407": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "HORACIO DESPACHANTE",
+    "cuentaContable": "1150116",
+    "cuitOriginal": "30-71495340-7"
+  },
+  "30654929692": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "BANK S.A",
+    "cuentaContable": "1150116",
+    "cuitOriginal": "30-65492969-2"
+  },
+  "30715697897": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "RUTA SEGURA SRL",
+    "cuentaContable": "1150116",
+    "cuitOriginal": "30-71569789-7"
+  },
+  "30640500235": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "DODERO SMARTS LOGISTICS",
+    "cuentaContable": "1150116",
+    "cuitOriginal": "30-64050023-5"
+  },
+  "30999057167": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "MINISTERIO",
+    "cuentaContable": "1150116",
+    "cuitOriginal": "30-99905716-7"
+  },
+  "30710584113": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "KNA S.A.",
+    "cuentaContable": "1150116",
+    "cuitOriginal": "30-71058411-3"
+  },
+  "27110998681": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "ANA MARIA CUEVA",
+    "cuentaContable": "1150116",
+    "cuitOriginal": "27-11099868-1"
+  },
+  "30686226286": {
+    "maestro": "CCO",
+    "instancia": "11",
+    "nombreProveedor": "GAS 10",
+    "cuentaContable": "52706",
+    "cuitOriginal": "30-68622628-6"
+  },
+  "30657864117": {
+    "maestro": "CCO",
+    "instancia": "11",
+    "nombreProveedor": "NATURGY BAN S.A",
+    "cuentaContable": "52706",
+    "cuitOriginal": "30-65786411-7"
+  },
+  "30715747894": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MELL SPORTS S.A.",
+    "cuentaContable": "52615",
+    "cuitOriginal": "30-71574789-4"
+  },
+  "30694547903": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MULTICAJAS S A",
+    "cuentaContable": "52615",
+    "cuitOriginal": "30-69454790-3"
+  },
+  "30715778722": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "DLOCAL ARGENTINA S.A",
+    "cuentaContable": "52615",
+    "cuitOriginal": "30-71577872-2"
+  },
+  "33709585229": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GOOGLE ARGENTINA S.R.L",
+    "cuentaContable": "52615",
+    "cuitOriginal": "33-70958522-9"
+  },
+  "23162253719": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "EL MUNDO DE LA BOLSA",
+    "cuentaContable": "52615",
+    "cuitOriginal": "23-16225371-9"
+  },
+  "20206351684": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "DE PIERO FLAVIO DAMIAN",
+    "cuentaContable": "52615",
+    "cuitOriginal": "20-20635168-4"
+  },
+  "30714012734": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "BKL",
+    "cuentaContable": "52615",
+    "cuitOriginal": "30-71401273-4"
+  },
+  "30689026032": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "LICSA",
+    "cuentaContable": "52120",
+    "cuitOriginal": "30-68902603-2"
+  },
+  "30690228234": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "WORKHOUSE SERVICE S.A (cbu)",
+    "cuentaContable": "52120",
+    "cuitOriginal": "30-69022823-4"
+  },
+  "30714350184": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "ALL SAINTS S.A.",
+    "cuentaContable": "53308",
+    "cuitOriginal": "30-71435018-4"
+  },
+  "30708051531": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "OBLIMAR S.A.",
+    "cuentaContable": "53308",
+    "cuitOriginal": "30-70805153-1"
+  },
+  "30710767730": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "GRUPO SUDAMERICANO DE GOLOSINA",
+    "cuentaContable": "53308",
+    "cuitOriginal": "30-71076773-0"
+  },
+  "33718157949": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "LS FIDEICOMISO",
+    "cuentaContable": "53308",
+    "cuitOriginal": "33-71815794-9"
+  },
+  "33600905029": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "MAXIPACK S.A.",
+    "cuentaContable": "53308",
+    "cuitOriginal": "33-60090502-9"
+  },
+  "30715142682": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "LAGES S.R.L.",
+    "cuentaContable": "53308",
+    "cuitOriginal": "30-71514268-2"
+  },
+  "33712206409": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "AMD SEGURIDAD S.A.",
+    "cuentaContable": "52314",
+    "cuitOriginal": "33-71220640-9"
+  },
+  "30717192199": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "PALERMOROY SRL",
+    "cuentaContable": "52111",
+    "cuitOriginal": "30-71719219-9"
+  },
+  "30678814357": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MOVISTAR",
+    "cuentaContable": "52102",
+    "cuitOriginal": "30-67881435-7"
+  },
+  "30639453738": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "TELECOM",
+    "cuentaContable": "52102",
+    "cuitOriginal": "30-63945373-8"
+  },
+  "30639453975": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "TELEFONICA DE ARGENTINA SA",
+    "cuentaContable": "52102",
+    "cuitOriginal": "30-63945397-5"
+  },
+  "30707397809": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "IDT CORPORACION",
+    "cuentaContable": "52102",
+    "cuitOriginal": "30-70739780-9"
+  },
+  "20120821637": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "RAWE EDGARDO -nuevo CBU*",
+    "cuentaContable": "52114",
+    "cuitOriginal": "20-12082163-7"
+  },
+  "30717379760": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "GYS CARROCERIA",
+    "cuentaContable": "53309",
+    "cuitOriginal": "30-71737976-0"
+  },
+  "30716685132": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "TAURINO S.R.L.",
+    "cuentaContable": "53309",
+    "cuitOriginal": "30-71668513-2"
+  },
+  "30708490438": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "WHT S.A.",
+    "cuentaContable": "53316",
+    "cuitOriginal": "30-70849043-8"
+  },
+  "30711980098": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "Salamanca Distribuidora S.A.",
+    "cuentaContable": "51115",
+    "cuitOriginal": "30-71198009-8"
+  },
+  "30712335250": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "EULE GRAPHICS",
+    "cuentaContable": "51115",
+    "cuitOriginal": "30-71233525-0"
+  },
+  "30711093245": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "ONCE KIOSCOS SERVICE SRL",
+    "cuentaContable": "51115",
+    "cuitOriginal": "30-71109324-5"
+  },
+  "20127197548": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "PLASTIC DOORS",
+    "cuentaContable": "51115",
+    "cuitOriginal": "20-12719754-8"
+  },
+  "30716414767": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "ALMAX INC S.R.L.",
+    "cuentaContable": "51115",
+    "cuitOriginal": "30-71641476-7"
+  },
+  "23284527534": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "GRANDON MARIA LAURA",
+    "cuentaContable": "51104",
+    "cuitOriginal": "23-28452753-4"
+  },
+  "30709284858": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "GEDEFE SRL",
+    "cuentaContable": "51104",
+    "cuitOriginal": "30-70928485-8"
+  },
+  "30712293132": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "GRAN SASSO S.R.L.",
+    "cuentaContable": "51104",
+    "cuitOriginal": "30-71229313-2"
+  },
+  "30707059806": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "LODISER",
+    "cuentaContable": "51104",
+    "cuitOriginal": "30-70705980-6"
+  },
+  "30583597030": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "RUIZ HERMANOS",
+    "cuentaContable": "51104",
+    "cuitOriginal": "30-58359703-0"
+  },
+  "30639518600": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "SENDA S R L",
+    "cuentaContable": "51104",
+    "cuitOriginal": "30-63951860-0"
+  },
+  "30716776294": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "GLOBAL TRADE CUSTOMS SA",
+    "cuentaContable": "51104",
+    "cuitOriginal": "30-71677629-4"
+  },
+  "30615424915": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "FIRENZE SRL",
+    "cuentaContable": "51104",
+    "cuitOriginal": "30-61542491-5"
+  },
+  "27281698376": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "Julieta Verdiquio **nuevo CBU*",
+    "cuentaContable": "51104",
+    "cuitOriginal": "27-28169837-6"
+  },
+  "30684119105": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "MV SHOES SRL",
+    "cuentaContable": "51104",
+    "cuitOriginal": "30-68411910-5"
+  },
+  "30708621869": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "TINCOL S.A.",
+    "cuentaContable": "51104",
+    "cuitOriginal": "30-70862186-9"
+  },
+  "30715534971": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "MULTIPERCHAS",
+    "cuentaContable": "51104",
+    "cuitOriginal": "30-71553497-1"
+  },
+  "33708003889": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "PERCHAS JAZZ",
+    "cuentaContable": "51104",
+    "cuitOriginal": "33-70800388-9"
+  },
+  "27190566035": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "SURIEL CONCEPCION RAMONA",
+    "cuentaContable": "51104",
+    "cuitOriginal": "27-19056603-5"
+  },
+  "30610488079": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "INDUSNOR S.A.",
+    "cuentaContable": "51104",
+    "cuitOriginal": "30-61048807-9"
+  },
+  "20291260021": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "PUGLIESE MARIANO ARIEL",
+    "cuentaContable": "51104",
+    "cuitOriginal": "20-29126002-1"
+  },
+  "33707457819": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "KRON ELECTRONICS S,A.",
+    "cuentaContable": "51104",
+    "cuitOriginal": "33-70745781-9"
+  },
+  "30710766157": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "IMCO-STAMPI S.A",
+    "cuentaContable": "51104",
+    "cuitOriginal": "30-71076615-7"
+  },
+  "20924223724": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "MAMED LUIS ESTEBAN",
+    "cuentaContable": "51104",
+    "cuitOriginal": "20-92422372-4"
+  },
+  "27299629088": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "FORTI ANA PAULA",
+    "cuentaContable": "52313",
+    "cuitOriginal": "27-29962908-8"
+  },
+  "30714204110": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "TO OUTSOURCE S.A",
+    "cuentaContable": "52313",
+    "cuitOriginal": "30-71420411-0"
+  },
+  "30526874249": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "Fravega SACIEI",
+    "cuentaContable": "52313",
+    "cuitOriginal": "30-52687424-9"
+  },
+  "30610298601": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "INT. HEALTH SERVICES ARGENTINA",
+    "cuentaContable": "52313",
+    "cuitOriginal": "30-61029860-1"
+  },
+  "33714264929": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "FRUITLOSOPHY EMPRESAS SRL",
+    "cuentaContable": "52313",
+    "cuitOriginal": "33-71426492-9"
+  },
+  "20426576253": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "RUIZ, LUCAS MATIAS",
+    "cuentaContable": "52313",
+    "cuitOriginal": "20-42657625-3"
+  },
+  "30570220132": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "SUMINISTRA SRL",
+    "cuentaContable": "52313",
+    "cuitOriginal": "30-57022013-2"
+  },
+  "33696616049": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "EAT S.A.",
+    "cuentaContable": "52313",
+    "cuitOriginal": "33-69661604-9"
+  },
+  "23264664179": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "BADANIS",
+    "cuentaContable": "52313",
+    "cuitOriginal": "23-26466417-9"
+  },
+  "20322679743": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "ARG PROTECCION",
+    "cuentaContable": "52313",
+    "cuitOriginal": "20-32267974-3"
+  },
+  "30708551755": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "SIALAR SEGURIDAD SA",
+    "cuentaContable": "53312",
+    "cuitOriginal": "30-70855175-5"
+  },
+  "20950860775": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "MENSAJERIA EMPRESARIAL",
+    "cuentaContable": "52104",
+    "cuitOriginal": "20-95086077-5"
+  },
+  "30715147722": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "La Grafika",
+    "cuentaContable": "53315",
+    "cuitOriginal": "30-71514772-2"
+  },
+  "20167862269": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "COSTENARO DANIEL HORACIO",
+    "cuentaContable": "53315",
+    "cuitOriginal": "20-16786226-9"
+  },
+  "30708762853": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "RAMY SA",
+    "cuentaContable": "53315",
+    "cuitOriginal": "30-70876285-3"
+  },
+  "30716184338": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "SHIMANO ARGENTINA",
+    "cuentaContable": "53315",
+    "cuitOriginal": "30-71618433-8"
+  },
+  "30609539069": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "PAIHUEN RESORTDE MONTAÑA",
+    "cuentaContable": "53315",
+    "cuitOriginal": "30-60953906-9"
+  },
+  "30715167421": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ALIANZAS PRODUCCIONES S.A.",
+    "cuentaContable": "53315",
+    "cuitOriginal": "30-71516742-1"
+  },
+  "30714968730": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ANSAII.SA",
+    "cuentaContable": "53315",
+    "cuitOriginal": "30-71496873-0"
+  },
+  "30711454949": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "SINCRO",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-71145494-9"
+  },
+  "23338128959": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "MACHADO MATIAS DANIEL",
+    "cuentaContable": "53311",
+    "cuitOriginal": "23-33812895-9"
+  },
+  "30716900211": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "INDUSTRIAS REVIMET S.A",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-71690021-1"
+  },
+  "30718313100": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "PLG SERVICIOS INDUSTRIALES",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-71831310-0"
+  },
+  "27186537128": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "SANDOVAL OLGA BEATRIZ",
+    "cuentaContable": "53311",
+    "cuitOriginal": "27-18653712-8"
+  },
+  "30500430849": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "ETIGRAF S.A.",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-50043084-9"
+  },
+  "30716801604": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "Delta Limpieza Profesional S.R",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-71680160-4"
+  },
+  "30681547696": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "ALFA ELECTRICIDAD",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-68154769-6"
+  },
+  "30715549472": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "BCN INSTALACIONES SRL",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-71554947-2"
+  },
+  "30604462378": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "TURBOMARKET S.A",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-60446237-8"
+  },
+  "20129437147": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "DOME, FERNANDO ROBERTO",
+    "cuentaContable": "53311",
+    "cuitOriginal": "20-12943714-7"
+  },
+  "30707881409": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "HOSER ASCENSORES nuevo cbu",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-70788140-9"
+  },
+  "20369295137": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "ROSTAGNO SERGIO",
+    "cuentaContable": "53311",
+    "cuitOriginal": "20-36929513-7"
+  },
+  "30709969214": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "GATWICK S.R.L",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-70996921-4"
+  },
+  "30709909971": {
+    "maestro": "CCO",
+    "instancia": "11",
+    "nombreProveedor": "DENIS OBRAS S.A.",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-70990997-1"
+  },
+  "20306961382": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "AGUILAR ALFREDO SEBASTIAN",
+    "cuentaContable": "53311",
+    "cuitOriginal": "20-30696138-2"
+  },
+  "30709556076": {
+    "maestro": "CCO",
+    "instancia": "11",
+    "nombreProveedor": "EFMARCO ARGENTINA SRL",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-70955607-6"
+  },
+  "30681599793": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "ABRAFER SRL",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-68159979-3"
+  },
+  "30707953523": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "AJYB S.R.L.",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-70795352-3"
+  },
+  "20267605425": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "PROCONTROL",
+    "cuentaContable": "53311",
+    "cuitOriginal": "20-26760542-5"
+  },
+  "20316628444": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "ODIERNA GERMAN JORGE",
+    "cuentaContable": "53311",
+    "cuitOriginal": "20-31662844-4"
+  },
+  "33715350039": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "PUNTOWAN",
+    "cuentaContable": "53311",
+    "cuitOriginal": "33-71535003-9"
+  },
+  "30711310491": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "DEPSER",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-71131049-1"
+  },
+  "30636066857": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "ROJO HERMANOS SRL",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-63606685-7"
+  },
+  "33716706449": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "ENVAMEC SAS",
+    "cuentaContable": "53311",
+    "cuitOriginal": "33-71670644-9"
+  },
+  "23283809749": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "DESALVO, SEBASTIAN GABRIEL",
+    "cuentaContable": "53311",
+    "cuitOriginal": "23-28380974-9"
+  },
+  "20161301117": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "FERRARO, RICARDO ANTONIO",
+    "cuentaContable": "53311",
+    "cuitOriginal": "20-16130111-7"
+  },
+  "30710229992": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "AG SERVICIOS S.R.L",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-71022999-2"
+  },
+  "20352456854": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "GUERREIRO, JUAN JOSE",
+    "cuentaContable": "53311",
+    "cuitOriginal": "20-35245685-4"
+  },
+  "20261644232": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "ARNALDO AGUILERA",
+    "cuentaContable": "53311",
+    "cuitOriginal": "20-26164423-2"
+  },
+  "30715793233": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "NV FUMIGACIONES",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-71579323-3"
+  },
+  "30716481081": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "CINTAS METALICAS MOROS S.A.",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-71648108-1"
+  },
+  "30716416441": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "POYBE S.A.",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-71641644-1"
+  },
+  "30714666211": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "CALDEN",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-71466621-1"
+  },
+  "30715892991": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "PLG",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-71589299-1"
+  },
+  "27425875715": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "SOSA GAUTO IVANA YAZMIN",
+    "cuentaContable": "53311",
+    "cuitOriginal": "27-42587571-5"
+  },
+  "23162121979": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "LUGO ALEJANDRO RAMON",
+    "cuentaContable": "53311",
+    "cuitOriginal": "23-16212197-9"
+  },
+  "30689674751": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "CONTENEDORES HUGO",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-68967475-1"
+  },
+  "33515948029": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "famyca",
+    "cuentaContable": "53311",
+    "cuitOriginal": "33-51594802-9"
+  },
+  "30715552953": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "ALMASZ URBANA",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-71555295-3"
+  },
+  "20146189394": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "MULTIENVASE",
+    "cuentaContable": "53311",
+    "cuitOriginal": "20-14618939-4"
+  },
+  "27423009565": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "CARABAJAL YAMILA TATIANA",
+    "cuentaContable": "53311",
+    "cuitOriginal": "27-42300956-5"
+  },
+  "30712296921": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "ELECTRODOS",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-71229692-1"
+  },
+  "20127891789": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "LABORATORIO CIENTÍFICO MORENO",
+    "cuentaContable": "53311",
+    "cuitOriginal": "20-12789178-9"
+  },
+  "30717596222": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "LUVIC ALMACENAMIENTOS SRL",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-71759622-2"
+  },
+  "30710444834": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "MOVING ELECTROMECANISMOS S.R.L",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-71044483-4"
+  },
+  "30709293652": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "MUGELLO SRL",
+    "cuentaContable": "53311",
+    "cuitOriginal": "30-70929365-2"
+  },
+  "20082360078": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "HOLGADO RUBEN OMAR",
+    "cuentaContable": "53311",
+    "cuitOriginal": "20-08236007-8"
+  },
+  "20250946393": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "MATAFUEGOS LIBERTAD",
+    "cuentaContable": "53311",
+    "cuitOriginal": "20-25094639-3"
+  },
+  "20246612030": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "GARAY ALDO MARCELO",
+    "cuentaContable": "53311",
+    "cuitOriginal": "20-24661203-0"
+  },
+  "30655116512": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "EDESUR",
+    "cuentaContable": "52703",
+    "cuitOriginal": "30-65511651-2"
+  },
+  "30655116202": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "EDENOR",
+    "cuentaContable": "52703",
+    "cuitOriginal": "30-65511620-2"
+  },
+  "20047028435": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "ALSER COPY",
+    "cuentaContable": "52106",
+    "cuitOriginal": "20-04702843-5"
+  },
+  "27373995954": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "RUIZ MICAELA",
+    "cuentaContable": "52106",
+    "cuitOriginal": "27-37399595-4"
+  },
+  "30695045189": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "PLANET OFFICE",
+    "cuentaContable": "52106",
+    "cuitOriginal": "30-69504518-9"
+  },
+  "30714847720": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "EL ZEIBO SRL",
+    "cuentaContable": "52106",
+    "cuitOriginal": "30-71484772-0"
+  },
+  "20172002448": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "PAPELERA GRAFIPEL",
+    "cuentaContable": "52106",
+    "cuitOriginal": "20-17200244-8"
+  },
+  "30717573842": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "PRINPAQ SA",
+    "cuentaContable": "52106",
+    "cuitOriginal": "30-71757384-2"
+  },
+  "30654692889": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "DINAMICA COMERCIAL SRL",
+    "cuentaContable": "52106",
+    "cuitOriginal": "30-65469288-9"
+  },
+  "20167657290": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "VARELA JOSE LUIS",
+    "cuentaContable": "52106",
+    "cuitOriginal": "20-16765729-0"
+  },
+  "20168906677": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "SORIA ALFREDO ENRIQUE",
+    "cuentaContable": "52106",
+    "cuitOriginal": "20-16890667-7"
+  },
+  "30712294031": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "IMAGING GROUP",
+    "cuentaContable": "52106",
+    "cuitOriginal": "30-71229403-1"
+  },
+  "30704968465": {
+    "maestro": "CCO",
+    "instancia": "VS2",
+    "nombreProveedor": "COPIASUR SA",
+    "cuentaContable": "52106",
+    "cuitOriginal": "30-70496846-5"
+  },
+  "30714174262": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "KENTA S.R.L",
+    "cuentaContable": "53304",
+    "cuitOriginal": "30-71417426-2"
+  },
+  "33712386199": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "CLOUDINGSOFT S.R.L.",
+    "cuentaContable": "53304",
+    "cuitOriginal": "33-71238619-9"
+  },
+  "27299017139": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "ALESIO MARIA VERONICA",
+    "cuentaContable": "52112",
+    "cuitOriginal": "27-29901713-9"
+  },
+  "30662533072": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "ULTRALIGHT S.R.L. GARMIN",
+    "cuentaContable": "52112",
+    "cuitOriginal": "30-66253307-2"
+  },
+  "20213548892": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "REAL COM",
+    "cuentaContable": "52112",
+    "cuitOriginal": "20-21354889-2"
+  },
+  "30717758540": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "Big Tech S.R.L.",
+    "cuentaContable": "52112",
+    "cuitOriginal": "30-71775854-0"
+  },
+  "30701749606": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "NEXSYS",
+    "cuentaContable": "52112",
+    "cuitOriginal": "30-70174960-6"
+  },
+  "30715035886": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "DATAGLOBAL SRL",
+    "cuentaContable": "52112",
+    "cuitOriginal": "30-71503588-6"
+  },
+  "33708543409": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "PC CENTER",
+    "cuentaContable": "52112",
+    "cuitOriginal": "33-70854340-9"
+  },
+  "30716165805": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "FICHAP",
+    "cuentaContable": "52112",
+    "cuitOriginal": "30-71616580-5"
+  },
+  "27398335223": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "PAOLINI SOFIA",
+    "cuentaContable": "52112",
+    "cuitOriginal": "27-39833522-3"
+  },
+  "30709252239": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "INTEC SA",
+    "cuentaContable": "52112",
+    "cuitOriginal": "30-70925223-9"
+  },
+  "30708172517": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "ALIPACK S.A",
+    "cuentaContable": "52112",
+    "cuitOriginal": "30-70817251-7"
+  },
+  "33716378549": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "EDUCORP SRL",
+    "cuentaContable": "52112",
+    "cuitOriginal": "33-71637854-9"
+  },
+  "30699724633": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "EWAY",
+    "cuentaContable": "52112",
+    "cuitOriginal": "30-69972463-3"
+  },
+  "30708979615": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "MYCK TRADE SA",
+    "cuentaContable": "52112",
+    "cuitOriginal": "30-70897961-5"
+  },
+  "30646941136": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "SOFTLAND ARGENTINA S.A.",
+    "cuentaContable": "52112",
+    "cuitOriginal": "30-64694113-6"
+  },
+  "30586688703": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "OPTARIS S.A",
+    "cuentaContable": "52112",
+    "cuitOriginal": "30-58668870-3"
+  },
+  "30707677305": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "ALL KOM S.A.",
+    "cuentaContable": "52112",
+    "cuitOriginal": "30-70767730-5"
+  },
+  "30650966739": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "PLANEXWARE SA",
+    "cuentaContable": "52112",
+    "cuitOriginal": "30-65096673-9"
+  },
+  "30690783521": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "INTERBANKING SA",
+    "cuentaContable": "54103",
+    "cuitOriginal": "30-69078352-1"
+  },
+  "30709565075": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "AYSA S.A",
+    "cuentaContable": "52702",
+    "cuitOriginal": "30-70956507-5"
+  },
+  "30715600966": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "MEGAPRINTER",
+    "cuentaContable": "52109",
+    "cuitOriginal": "30-71560096-6"
+  },
+  "30579701761": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "EXPRESO CARGO",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-57970176-1"
+  },
+  "20396259134": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "AGUSTIN BECKER",
+    "cuentaContable": "53310",
+    "cuitOriginal": "20-39625913-4"
+  },
+  "30642604488": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "HORIZONTE TRANSPORTES SRL",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-64260448-8"
+  },
+  "30698011145": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "LOGISTICA ANDREANI",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-69801114-5"
+  },
+  "30716799022": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "CIUDADELA S.R.L.",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-71679902-2"
+  },
+  "30717442047": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "BUSCA LO MIO",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-71744204-7"
+  },
+  "27331503261": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "TRANSPORTE TRASDUO MAT",
+    "cuentaContable": "53310",
+    "cuitOriginal": "27-33150326-1"
+  },
+  "30714323322": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "MONTES Y ARROYOS",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-71432332-2"
+  },
+  "30643922157": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "VIA BARILOCHE SOCIEDAD ANONIMA",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-64392215-7"
+  },
+  "27923038340": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "TRANSPORTES S.M. - SAN MILLAN",
+    "cuentaContable": "53310",
+    "cuitOriginal": "27-92303834-0"
+  },
+  "20072601670": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "TRANSPORTE GONZALEZ",
+    "cuentaContable": "53310",
+    "cuitOriginal": "20-07260167-0"
+  },
+  "30717237109": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "BOOST YOUR SALES S.A.",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-71723710-9"
+  },
+  "20145164878": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "JOSE BECKER",
+    "cuentaContable": "53310",
+    "cuitOriginal": "20-14516487-8"
+  },
+  "20323253006": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "TRANSPORTE APAZA E HIJOS",
+    "cuentaContable": "53310",
+    "cuitOriginal": "20-32325300-6"
+  },
+  "30710893418": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "JM TRANSPORTES S.R.L.",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-71089341-8"
+  },
+  "30712458468": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "BEEL SUR S.A.",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-71245846-8"
+  },
+  "30717024393": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "OCA LOG S.A.",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-71702439-3"
+  },
+  "20307454689": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "TASCHETTI FRANCISCO ANG",
+    "cuentaContable": "53310",
+    "cuitOriginal": "20-30745468-9"
+  },
+  "33710158849": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "MASMELOS",
+    "cuentaContable": "53310",
+    "cuitOriginal": "33-71015884-9"
+  },
+  "20238645868": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "MARTIN VANNI",
+    "cuentaContable": "53310",
+    "cuitOriginal": "20-23864586-8"
+  },
+  "30696173008": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "TRADELOG SEDICA",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-69617300-8"
+  },
+  "30718235541": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "GRUPO DOVYALIS S.A",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-71823554-1"
+  },
+  "33699685459": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "CORREO ANDREANI S.A.",
+    "cuentaContable": "53310",
+    "cuitOriginal": "33-69968545-9"
+  },
+  "30686978350": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "CREDIFIN LOGISTICA",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-68697835-0"
+  },
+  "30709781924": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "LOGISTICA LAS CADENAS",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-70978192-4"
+  },
+  "30717233715": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "Francesco Logistica srl",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-71723371-5"
+  },
+  "30717595846": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "SOL NORTEÑO",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-71759584-6"
+  },
+  "30717859274": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "GRUPO MAYLI S.R.L.",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-71785927-4"
+  },
+  "30709353221": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "EL TROPEL SRL",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-70935322-1"
+  },
+  "20138585906": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "BIANCO HECTOR OSCAR",
+    "cuentaContable": "53310",
+    "cuitOriginal": "20-13858590-6"
+  },
+  "30716126699": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "GRUPO BS S.R.L.",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-71612669-9"
+  },
+  "20357929343": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "SILGUERO DIEGO LUCAS",
+    "cuentaContable": "53310",
+    "cuitOriginal": "20-35792934-3"
+  },
+  "20290463980": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "TRANSPORTE MARCELO MARTINEZ",
+    "cuentaContable": "53310",
+    "cuitOriginal": "20-29046398-0"
+  },
+  "20216571879": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "Trans Matias CARBALLO GUSTAVO",
+    "cuentaContable": "53310",
+    "cuitOriginal": "20-21657187-9"
+  },
+  "30556565798": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "TRANSPORTES CRUZ DEL SUR",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-55656579-8"
+  },
+  "30708260629": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "SERVICIOS LOGISTICOS INTEGRADO",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-70826062-9"
+  },
+  "30579939008": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "TRANSPORTE LA SEVILLANITA SRL",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-57993900-8"
+  },
+  "20107178040": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "TTE MH",
+    "cuentaContable": "53310",
+    "cuitOriginal": "20-10717804-0"
+  },
+  "30717111792": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "EXPRESO 7400 S.R.L.",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-71711179-2"
+  },
+  "30715686054": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "MERCADO ENVIOS-MELI LOG SRL",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-71568605-4"
+  },
+  "30707632883": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "EXPRESO MAIPU SA",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-70763288-3"
+  },
+  "20359521538": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "SERVICIO TRANSPORTELLI",
+    "cuentaContable": "53310",
+    "cuitOriginal": "20-35952153-8"
+  },
+  "20305598462": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "APAZA JOSUE DAVID",
+    "cuentaContable": "53310",
+    "cuitOriginal": "20-30559846-2"
+  },
+  "30714776203": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "LOGISTICA SUDAMERICANA",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-71477620-3"
+  },
+  "30710842090": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "BBM LOGISTICA SA",
+    "cuentaContable": "1150117",
+    "cuitOriginal": "30-71084209-0"
+  },
+  "30715038087": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "KINGSHIP LINE SA",
+    "cuentaContable": "1150117",
+    "cuitOriginal": "30-71503808-7"
+  },
+  "30717159140": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "RICHARD S.A",
+    "cuentaContable": "53332",
+    "cuitOriginal": "30-71715914-0"
+  },
+  "30714736724": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "SHIP NOW SRL",
+    "cuentaContable": "53564",
+    "cuitOriginal": "30-71473672-4"
+  },
+  "30717691268": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "JOMA75",
+    "cuentaContable": "52305",
+    "cuitOriginal": "30-71769126-8"
+  },
+  "30715814206": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "JANOS GROUP S.R.L.",
+    "cuentaContable": "52305",
+    "cuitOriginal": "30-71581420-6"
+  },
+  "30716932245": {
+    "maestro": "CCO",
+    "instancia": "MESES",
+    "nombreProveedor": "MEXX COMPUTACION",
+    "cuentaContable": "1260105",
+    "cuitOriginal": "30-71693224-5"
+  },
+  "30702651677": {
+    "maestro": "CCO",
+    "instancia": "MESES",
+    "nombreProveedor": "WORLD ARGENTINA SRL",
+    "cuentaContable": "1260105",
+    "cuitOriginal": "30-70265167-7"
+  },
+  "30717130215": {
+    "maestro": "CCO",
+    "instancia": "MESES",
+    "nombreProveedor": "SOLVERY SRL",
+    "cuentaContable": "1260105",
+    "cuitOriginal": "30-71713021-5"
+  },
+  "30689916925": {
+    "maestro": "CCO",
+    "instancia": "MESES",
+    "nombreProveedor": "ANYX SRL",
+    "cuentaContable": "1260105",
+    "cuitOriginal": "30-68991692-5"
+  },
+  "30500037217": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "B.A. SEGUROS ALLIANZ",
+    "cuentaContable": "55103",
+    "cuitOriginal": "30-50003721-7"
+  },
+  "30646663691": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "TZEDAKA",
+    "cuentaContable": "53343",
+    "cuitOriginal": "30-64666369-1"
+  },
+  "30598027494": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "CORDIS S.A.",
+    "cuentaContable": "51104",
+    "cuitOriginal": "30-59802749-4"
+  },
+  "30710811160": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "BRAKU S.A.",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-71081116-0"
+  },
+  "30710241984": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "POLIVIAS S/A",
+    "cuentaContable": "1150117",
+    "cuitOriginal": "30-71024198-4"
+  },
+  "30709667749": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "OVERSEAS LOGISTICA SA",
+    "cuentaContable": "54110",
+    "cuitOriginal": "30-70966774-9"
+  },
+  "33707147739": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "GESTION ESTRATEGICA S A",
+    "cuentaContable": "52601",
+    "cuitOriginal": "33-70714773-9"
+  },
+  "30717006603": {
+    "maestro": "CCO",
+    "instancia": "4",
+    "nombreProveedor": "Cobros en Linea SA",
+    "cuentaContable": "2110146",
+    "cuitOriginal": "30-71700660-3"
+  },
+  "33693450239": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "ADMINISTRACION NAC DE ADUANAS",
+    "cuentaContable": "1150115",
+    "cuitOriginal": "33-69345023-9"
+  },
+  "30707109714": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "E-MAGEN",
+    "cuentaContable": "51113",
+    "cuitOriginal": "30-70710971-4"
+  },
+  "34546687068": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "INTI",
+    "cuentaContable": "51101",
+    "cuitOriginal": "34-54668706-8"
+  },
+  "30657138661": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "TEFASA",
+    "cuentaContable": "51101",
+    "cuitOriginal": "30-65713866-1"
+  },
+  "30656515224": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "DEPOSITO FISCAL BUENOS AIRES S",
+    "cuentaContable": "51101",
+    "cuitOriginal": "30-65651522-4"
+  },
+  "30700940957": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "UPS DE ARGENTINA SA.",
+    "cuentaContable": "53306",
+    "cuitOriginal": "30-70094095-7"
+  },
+  "30580111315": {
+    "maestro": "CCO",
+    "instancia": "5",
+    "nombreProveedor": "DHL",
+    "cuentaContable": "53306",
+    "cuitOriginal": "30-58011131-5"
+  },
+  "30594494187": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "FEDEX",
+    "cuentaContable": "53306",
+    "cuitOriginal": "30-59449418-7"
+  },
+  "20269528207": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "RODRIGO NICOLAS FORCINITO",
+    "cuentaContable": "52308",
+    "cuitOriginal": "20-26952820-7"
+  },
+  "33693515349": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "PUNKE SA",
+    "cuentaContable": "52308",
+    "cuitOriginal": "33-69351534-9"
+  },
+  "20201802025": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ROBERTO GARNICA",
+    "cuentaContable": "52308",
+    "cuitOriginal": "20-20180202-5"
+  },
+  "30716325586": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GO CUOTAS",
+    "cuentaContable": "52308",
+    "cuitOriginal": "30-71632558-6"
+  },
+  "20169145939": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "PEJLA CARLOS ADRIAN (TR)",
+    "cuentaContable": "52308",
+    "cuitOriginal": "20-16914593-9"
+  },
+  "30717549054": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CARLOS COLOMBO",
+    "cuentaContable": "52308",
+    "cuitOriginal": "30-71754905-4"
+  },
+  "20205673815": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "STELUNG MARIANO LIONEL",
+    "cuentaContable": "52308",
+    "cuitOriginal": "20-20567381-5"
+  },
+  "20162186621": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "SERGIO GUELMAN",
+    "cuentaContable": "52308",
+    "cuitOriginal": "20-16218662-1"
+  },
+  "20270990372": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "OSCAR LAVIUZZA",
+    "cuentaContable": "52308",
+    "cuitOriginal": "20-27099037-2"
+  },
+  "20053339841": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "HECTOR BERTONI",
+    "cuentaContable": "52308",
+    "cuitOriginal": "20-05333984-1"
+  },
+  "20247728342": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MARTINEZ UKRAINEC GONZALO RODR",
+    "cuentaContable": "52308",
+    "cuitOriginal": "20-24772834-2"
+  },
+  "30703088534": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MERCADO LIBRE",
+    "cuentaContable": "52308",
+    "cuitOriginal": "30-70308853-4"
+  },
+  "27174624890": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MONICA GUELMAN",
+    "cuentaContable": "52308",
+    "cuitOriginal": "27-17462489-0"
+  },
+  "27280340559": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MARIANA ZAMUDIO BECHARA",
+    "cuentaContable": "52308",
+    "cuitOriginal": "27-28034055-9"
+  },
+  "20273043439": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "FERNANDO SILVA",
+    "cuentaContable": "52308",
+    "cuitOriginal": "20-27304343-9"
+  },
+  "33716465549": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "CLAP CAPACITACION S.R.L.",
+    "cuentaContable": "52306",
+    "cuitOriginal": "33-71646554-9"
+  },
+  "23301000669": {
+    "maestro": "CCO",
+    "instancia": "3",
+    "nombreProveedor": "QUILES, FEDERICO",
+    "cuentaContable": "53323",
+    "cuitOriginal": "23-30100066-9"
+  },
+  "20083417715": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "METALURGICA F ORLANTE",
+    "cuentaContable": "53321",
+    "cuitOriginal": "20-08341771-5"
+  },
+  "30717299635": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "NPCT",
+    "cuentaContable": "53322",
+    "cuitOriginal": "30-71729963-5"
+  },
+  "30714113751": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "TM GLOBAL MEDIA",
+    "cuentaContable": "53322",
+    "cuitOriginal": "30-71411375-1"
+  },
+  "30717269140": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "BRANDPADEL S.R.L",
+    "cuentaContable": "53322",
+    "cuitOriginal": "30-71726914-0"
+  },
+  "30710787588": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ACTITUD ARGENTINA",
+    "cuentaContable": "53322",
+    "cuitOriginal": "30-71078758-8"
+  },
+  "30718383052": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "SOLUCIONES Y SERVICIOS TANDILE",
+    "cuentaContable": "53322",
+    "cuitOriginal": "30-71838305-2"
+  },
+  "20389492516": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "HERRERA TOMAS DANIEL",
+    "cuentaContable": "53322",
+    "cuitOriginal": "20-38949251-6"
+  },
+  "30717402150": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "AL ENTERTAINMENT",
+    "cuentaContable": "53322",
+    "cuitOriginal": "30-71740215-0"
+  },
+  "27376070838": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CAMILA CATALDO",
+    "cuentaContable": "53324",
+    "cuitOriginal": "27-37607083-8"
+  },
+  "20388889838": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "BERMATOV, SIMON",
+    "cuentaContable": "53324",
+    "cuitOriginal": "20-38888983-8"
+  },
+  "30708163704": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "ITBN S.A.",
+    "cuentaContable": "53324",
+    "cuitOriginal": "30-70816370-4"
+  },
+  "20340985800": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GIL ESTEVES TOMAS MARTIN",
+    "cuentaContable": "53324",
+    "cuitOriginal": "20-34098580-0"
+  },
+  "20149298526": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "SERGIO LLAMERA",
+    "cuentaContable": "53324",
+    "cuitOriginal": "20-14929852-6"
+  },
+  "20358308857": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "RAMOS FACUNDO NICOLAS",
+    "cuentaContable": "53364",
+    "cuitOriginal": "20-35830885-7"
+  },
+  "30711710805": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CARPAS & ATV PARTS",
+    "cuentaContable": "53365",
+    "cuitOriginal": "30-71171080-5"
+  },
+  "24233517832": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "SOLIS MARIA CECILIA",
+    "cuentaContable": "53361",
+    "cuitOriginal": "24-23351783-2"
+  },
+  "30718455355": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GRAFICA RAMLIL S.A",
+    "cuentaContable": "53361",
+    "cuitOriginal": "30-71845535-5"
+  },
+  "33712251439": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "BAZEPPELIN S.R.L",
+    "cuentaContable": "53361",
+    "cuitOriginal": "33-71225143-9"
+  },
+  "30707520384": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GENTE ACTIVA S.R.L",
+    "cuentaContable": "53361",
+    "cuitOriginal": "30-70752038-4"
+  },
+  "30708161426": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "PEOPÉ SRL",
+    "cuentaContable": "53361",
+    "cuitOriginal": "30-70816142-6"
+  },
+  "30715843257": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "MEDIA SIGNAGE SAS",
+    "cuentaContable": "53367",
+    "cuitOriginal": "30-71584325-7"
+  },
+  "24395224111": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "INOSTROZA MARTIN JAVIER",
+    "cuentaContable": "53367",
+    "cuitOriginal": "24-39522411-1"
+  },
+  "27207624549": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "GALLAZZI SANDRA MABEL",
+    "cuentaContable": "53367",
+    "cuitOriginal": "27-20762454-9"
+  },
+  "20324024876": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "SCARPONI FRANCISCO LUIS",
+    "cuentaContable": "53367",
+    "cuitOriginal": "20-32402487-6"
+  },
+  "30716769360": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CAF MARKETING Y ACCESOS",
+    "cuentaContable": "53367",
+    "cuitOriginal": "30-71676936-0"
+  },
+  "30715121766": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "M2R S.A",
+    "cuentaContable": "53367",
+    "cuitOriginal": "30-71512176-6"
+  },
+  "30713845708": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "POP CONSTRUCCIONES S.R.L",
+    "cuentaContable": "53367",
+    "cuitOriginal": "30-71384570-8"
+  },
+  "30711527741": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "CLINICAS DE NATACION Y ASESOR",
+    "cuentaContable": "53367",
+    "cuitOriginal": "30-71152774-1"
+  },
+  "30715776002": {
+    "maestro": "CCO",
+    "instancia": "2",
+    "nombreProveedor": "DISEÑO, TECNOLOGIA E IMAGEN SR",
+    "cuentaContable": "53367",
+    "cuitOriginal": "30-71577600-2"
+  },
+  "30500288031": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "ZANNIELLO",
+    "cuentaContable": "1130110",
+    "cuitOriginal": "30-50028803-1"
+  },
+  "20265773924": {
+    "maestro": "CCO",
+    "instancia": "MESES",
+    "nombreProveedor": "FM CONTROL",
+    "cuentaContable": "1260131",
+    "cuitOriginal": "20-26577392-4"
+  },
+  "20359725427": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "NICOLAS VENTURA PROPIEDADES",
+    "cuentaContable": "52701",
+    "cuitOriginal": "20-35972542-7"
+  },
+  "20475564090": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "ELSNER THOMAS",
+    "cuentaContable": "52701",
+    "cuitOriginal": "20-47556409-0"
+  },
+  "30560254195": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "PBBPOLISUR S.R.L.",
+    "cuentaContable": "52701",
+    "cuitOriginal": "30-56025419-5"
+  },
+  "30711801037": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "TECNORACKS",
+    "cuentaContable": "52701",
+    "cuitOriginal": "30-71180103-7"
+  },
+  "30710794010": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "SNACKFOOD S.A.",
+    "cuentaContable": "52701",
+    "cuitOriginal": "30-71079401-0"
+  },
+  "30718312791": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "LESFAU",
+    "cuentaContable": "52701",
+    "cuitOriginal": "30-71831279-1"
+  },
+  "20141212142": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "COHEN MAURICIO DANIEL",
+    "cuentaContable": "52701",
+    "cuitOriginal": "20-14121214-2"
+  },
+  "30647500397": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "BOSS ARGENTINA S.A.",
+    "cuentaContable": "52701",
+    "cuitOriginal": "30-64750039-7"
+  },
+  "30718583981": {
+    "maestro": "CCO",
+    "instancia": "12",
+    "nombreProveedor": "CONDOMINIO FUCHS OMAR",
+    "cuentaContable": "52701",
+    "cuitOriginal": "30-71858398-1"
+  },
+  "27214398996": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "CASTRO ANDREA CECILIA",
+    "cuentaContable": "52701",
+    "cuitOriginal": "27-21439899-6"
+  },
+  "30708570946": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "CARBONE AUTOELEVADORES",
+    "cuentaContable": "52701",
+    "cuitOriginal": "30-70857094-6"
+  },
+  "30717090647": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "MOVERTEC",
+    "cuentaContable": "52701",
+    "cuitOriginal": "30-71709064-7"
+  },
+  "20227060272": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "GONZALEZ MARCELO AUTOELEVADORE",
+    "cuentaContable": "52701",
+    "cuitOriginal": "20-22706027-2"
+  },
+  "30715709313": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "ESPACIO HINDU S.A. (PANA 29D)",
+    "cuentaContable": "52701",
+    "cuitOriginal": "30-71570931-3"
+  },
+  "27048380870": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "CARDOZO IRMA GUADALUPE",
+    "cuentaContable": "52701",
+    "cuitOriginal": "27-04838087-0"
+  },
+  "20113522675": {
+    "maestro": "CCO",
+    "instancia": "14",
+    "nombreProveedor": "ELSNER JORGE EDUARDO",
+    "cuentaContable": "52701",
+    "cuitOriginal": "20-11352267-5"
+  },
+  "30710007450": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "CONDOMINIO LORIZIO TERESA Y PI",
+    "cuentaContable": "52701",
+    "cuitOriginal": "30-71000745-0"
+  },
+  "30711257043": {
+    "maestro": "CCO",
+    "instancia": "VS",
+    "nombreProveedor": "PANAMERICANA 31 SRL",
+    "cuentaContable": "52701",
+    "cuitOriginal": "30-71125704-3"
+  },
+  "30688607740": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "AUTOELEVADORES OLIVERA SA",
+    "cuentaContable": "52701",
+    "cuitOriginal": "30-68860774-0"
+  },
+  "20101961088": {
+    "maestro": "CCO",
+    "instancia": "1",
+    "nombreProveedor": "BIGIO DANIEL JOSE",
+    "cuentaContable": "52701",
+    "cuitOriginal": "20-10196108-8"
+  },
+  "30625482522": {
+    "maestro": "CCO",
+    "instancia": "9",
+    "nombreProveedor": "LO PRIMO SA",
+    "cuentaContable": "53310",
+    "cuitOriginal": "30-62548252-2"
+  },
+  "30707121706": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "ADMINISTRATIVE PROC.CENTER",
+    "cuentaContable": "1150116",
+    "cuitOriginal": "30-70712170-6"
+  },
+  "27188754266": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "EBEDE DAYANA",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "27-18875426-6"
+  },
+  "30715621238": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "ANPAIN SRL",
+    "cuentaContable": "1150117",
+    "cuitOriginal": "30-71562123-8"
+  },
+  "30590578971": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "EXOLGAN",
+    "cuentaContable": "1150116",
+    "cuitOriginal": "30-59057897-1"
+  },
+  "30713553502": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "GATE PRIORITY",
+    "cuentaContable": "1150116",
+    "cuitOriginal": "30-71355350-2"
+  },
+  "30552483304": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "COAFI SOCIEDAD ANONIMA",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-55248330-4"
+  },
+  "30645473325": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "FIBRALTEX S.A.",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-64547332-5"
+  },
+  "33717422649": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "De Blue Gold Team - casa denim",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "33-71742264-9"
+  },
+  "30717021963": {
+    "maestro": "IMP",
+    "instancia": "1",
+    "nombreProveedor": "OCEANIC INTERNACIONAL",
+    "cuentaContable": "1150117",
+    "cuitOriginal": "30-71702196-3"
+  },
+  "30709568910": {
+    "maestro": "CCO",
+    "instancia": "NULL",
+    "nombreProveedor": "MERCADO DE DULCES SRL",
+    "cuentaContable": "1150112",
+    "cuitOriginal": "30-70956891-0"
+  }
+}

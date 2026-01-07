@@ -1,0 +1,31 @@
+IMPE_IMPUESTO,CIMP_CATEGORIA_IMP,key_xtract
+IVP,2.5,iva_025
+IVP,P10,iva_105
+IVP,P21,iva_21
+IVP,P27,iva_27
+IVP,P5,iva_05
+PBP,2.7,percepciones_iibb_caba
+PBP,BAI,percepciones_iibb_bs_as
+PBP,IC3,percepciones_iibb_cordoba
+PBP,MZA,percepciones_iibb_mendoza
+PBP,BAP,percepcion_iibb_arba
+PBP,ENT,percepciones_iibb_entre_rios
+PBP,CTE,percepciones_iibb_corrientes
+PBP,T16,percepciones_iibb_tucuman
+PBP,NEU,percepciones_iibb_neuquen
+PBP,CAT,percepciones_iibb_catamarca
+IVP,P3,iva_3
+PBP,JUJ,percepciones_iibb_jujuy
+PBP,PAM,percepciones_iibb_la_pampa
+PBP,PCH,percepciones_iibb_chubut
+PBP,PCZ,percepciones_iibb_chaco
+PBP,PMI,percepciones_iibb_misiones
+PBP,PRN,Percep IB RIO NEGRO
+PBP,PSA,percepciones_iibb_salta
+PBP,PSF,percepciones_iibb_santa_fe
+PBP,PSL,percepciones_iibb_san_luis
+PGS,PA1,percepcion_impuesto_a_las_ganancias
+PIP,IP3,Percp IVA 3%
+PBP,PFO,percepciones_iibb_formosa
+IVP,2.5,percepcion_iva_rg_2048
+PIP,IP1,percepcion_pip_ip1
